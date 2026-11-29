@@ -1,10 +1,14 @@
 {
   "nodes": [
-    {"id": "agent-harness", "label": "Agent harness", "heat": 5, "updated": "2026-11-21"},
+    {"id": "agent-harness", "label": "Agent harness", "heat": 5, "updated": "2026-11-29"},
     {"id": "memory-lifecycle", "label": "Memory lifecycle", "heat": 5, "updated": "2026-11-23"},
     {"id": "home", "label": "HoMe harness optimization", "heat": 5, "updated": "2026-11-28"},
     {"id": "task-memory", "label": "TASK Memory", "heat": 4, "updated": "2026-11-28"},
-    {"id": "pax-pluggable-harness", "label": "Pax pluggable harness", "heat": 4, "updated": "2026-11-28"}
+    {"id": "pax-pluggable-harness", "label": "Pax pluggable harness", "heat": 4, "updated": "2026-11-28"},
+    {"id": "neptune-graph-sessions", "label": "Neptune Graph Sessions", "heat": 4, "updated": "2026-11-29"},
+    {"id": "hyperharness", "label": "HyperHarness", "heat": 4, "updated": "2026-11-29"},
+    {"id": "context-graph", "label": "Context graph", "heat": 3, "updated": "2026-11-29"},
+    {"id": "graph-engineering", "label": "Graph engineering", "heat": 3, "updated": "2026-11-29"}
   ],
   "edges": [
     {"source": "home", "target": "memory-lifecycle", "source_id": "arxiv-2611.34624"},
@@ -14,6 +18,12 @@
     {"source": "task-memory", "target": "memory-lifecycle", "source_id": "x-task-memory"},
     {"source": "pax-pluggable-harness", "target": "agent-harness", "source_id": "blog-pydantic-pax"},
     {"source": "pax-pluggable-harness", "target": "mcp", "source_id": "x-pax-plugins"},
-    {"source": "pax-pluggable-harness", "target": "agent-harness", "source_id": "x-pax-plugins"}
+    {"source": "pax-pluggable-harness", "target": "agent-harness", "source_id": "x-pax-plugins"},
+    {"source": "neptune-graph-sessions", "target": "agent-harness", "source_id": "aws-neptune-graph-sessions"},
+    {"source": "neptune-graph-sessions", "target": "context-graph", "source_id": "aws-neptune-graph-sessions"},
+    {"source": "neptune-graph-sessions", "target": "graph-engineering", "source_id": "blog-vinish-neptune-sessions"},
+    {"source": "hyperharness", "target": "agent-harness", "source_id": "arxiv-2611.29062"},
+    {"source": "hyperharness", "target": "memory-lifecycle", "source_id": "arxiv-2611.29062"},
+    {"source": "hyperharness", "target": "agent-harness", "source_id": "site-hyperharness"}
   ]
 }

@@ -1,0 +1,50 @@
+[
+  {
+    "id": "aws-neptune-graph-sessions",
+    "type": "product",
+    "title": "Amazon Neptune Graph Sessions generally available",
+    "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-neptune-graph-sessions-generally-available/",
+    "date": "2026-11-27",
+    "notes": "Scale-to-zero compute mode for Neptune Analytics; 4/8 s-NCU start, 2x headroom, 15-min idle to zero, openCypher; targets GraphRAG agents and per-user analytics."
+  },
+  {
+    "id": "blog-vinish-neptune-sessions",
+    "type": "blog",
+    "title": "Amazon Neptune Graph Sessions: Scale-to-Zero Graphs for AI Agents and GraphRAG",
+    "url": "https://vinish.dev/amazon-neptune-graph-sessions-scale-to-zero-graphs-for-ai-agents",
+    "date": "2026-11-28",
+    "notes": "Independent breakdown of starting sizes, headroom, billing, and use cases."
+  },
+  {
+    "id": "arxiv-2611.29062",
+    "type": "paper",
+    "title": "HyperHarness: Learning to Generate Personalized Agent Harnesses from User Histories",
+    "url": "https://arxiv.org/abs/2611.29062",
+    "date": "2026-11-21",
+    "notes": "Shared generator synthesizes per-user retrieval + guidance code; top in 7/9 settings, up to +5.95 pts, 90.32% token reduction vs long-context."
+  },
+  {
+    "id": "site-hyperharness",
+    "type": "project",
+    "title": "HyperHarness project page",
+    "url": "https://zhaoxuan.info/hyperharness/",
+    "date": "2026-11-21",
+    "notes": "Teaser, method contrast vs per-user optimization, and reported numbers."
+  },
+  {
+    "id": "x-hyperharness-note",
+    "type": "post",
+    "title": "HyperHarness custom retrieval code per user",
+    "url": "https://x.com/RajaPatnaik/status/2126853658034020686",
+    "date": "2026-11-29",
+    "notes": "Independent note on one-pass personalized harness generation and token cut."
+  },
+  {
+    "id": "x-skills-over-prompts",
+    "type": "post",
+    "title": "Skills are the prompts (YC / Garry Tan framing)",
+    "url": "https://x.com/Demetrius_Grego/status/2126851116604297313",
+    "date": "2026-11-29",
+    "notes": "Signal: skills package workflows; repeated language across skill packs and MCP mentions. Heat 3."
+  }
+]
