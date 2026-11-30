@@ -1,0 +1,42 @@
+[
+  {
+    "id": "arxiv-2611.34147",
+    "type": "paper",
+    "title": "Letting Models Manage Their Own Context: Where We Stand",
+    "url": "https://arxiv.org/abs/2611.34147",
+    "date": "2026-11-25",
+    "notes": "Model-driven context API in NOOA vs harness-triggered compaction; accuracy gains at tight budgets, KV-cache suffix reuse."
+  },
+  {
+    "id": "gh-nooa",
+    "type": "repo",
+    "title": "NVIDIA-NeMo/labs-OO-Agents (NOOA)",
+    "url": "https://github.com/nvidia-nemo/labs-OO-Agents",
+    "date": "2026-11-30",
+    "notes": "Open-source object-oriented agent harness that exposes the context API used in the paper."
+  },
+  {
+    "id": "x-nooa-author",
+    "type": "post",
+    "title": "Author points to NOOA for model-driven context",
+    "url": "https://x.com/devoto_alessio/status/2127121834290418055",
+    "date": "2026-11-29",
+    "notes": "Alessio Devoto: play with model-driven context management in NOOA."
+  },
+  {
+    "id": "blog-skills-over-mcp",
+    "type": "blog",
+    "title": "MCP servers can now deliver AI agent skills",
+    "url": "https://venturebeat.com/technology/mcp-servers-can-now-deliver-ai-agent-skills-changing-what-companies-approve-when-they-connect-one",
+    "date": "2026-11-25",
+    "notes": "Skills over MCP public beta in Claude/Claude Code; servers ship playbooks with tools."
+  },
+  {
+    "id": "openai-agent-builder-shutdown",
+    "type": "product",
+    "title": "OpenAI Agent Builder shutdown 30 Nov 2026",
+    "url": "https://platform.openai.com/docs/deprecations",
+    "date": "2026-11-30",
+    "notes": "Visual agent builder ends; migrate to Agents SDK or Workspace Agents; Evals read-only. Signal only."
+  }
+]
