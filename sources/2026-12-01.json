@@ -1,0 +1,58 @@
+[
+  {
+    "id": "doordash-dsg",
+    "type": "blog",
+    "title": "How DoorDash Reduced LLM Search Costs by 98% Without Losing Accuracy",
+    "url": "https://careersatdoordash.com/blog/how-doordash-reduced-llm-search-costs-by-98-without-losing-accuracy/",
+    "date": "2026-10-29",
+    "notes": "DSG MCP-compatible gateway; 98% search-provider cost cut, accuracy held."
+  },
+  {
+    "id": "infoq-doordash-dsg",
+    "type": "news",
+    "title": "DoorDash Cuts LLM Search Costs by 98% by Decoupling Retrieval from Reasoning",
+    "url": "https://www.infoq.com/news/2026/11/doordash-decoupled-search/",
+    "date": "2026-11-30",
+    "notes": "Independent coverage of DSG architecture and numbers."
+  },
+  {
+    "id": "cloudflare-code-mode",
+    "type": "blog",
+    "title": "Code Mode: give agents an entire API in 1,000 tokens",
+    "url": "https://blog.cloudflare.com/code-mode-mcp/",
+    "date": "2026-02-20",
+    "notes": "Code Mode MCP pattern; full Cloudflare API in ~1k tokens."
+  },
+  {
+    "id": "cloudflare-code-mode-docs",
+    "type": "docs",
+    "title": "Cloudflare Agents — Code Mode",
+    "url": "https://developers.cloudflare.com/agents/model-context-protocol/codemode/",
+    "date": "2026-11-30",
+    "notes": "Current docs for server-side and client-side Code Mode."
+  },
+  {
+    "id": "x-code-mode-thread",
+    "type": "post",
+    "title": "Anthropic MCP code-mode token drop",
+    "url": "https://x.com/ridark_eth/status/2127449122361729274",
+    "date": "2026-11-30",
+    "notes": "X thread summarizing 150k → 2k token reduction via code mode."
+  },
+  {
+    "id": "ms-graphrag-zero",
+    "type": "blog",
+    "title": "The evolution of GraphRAG: GraphRAG Zero",
+    "url": "https://www.microsoft.com/en-us/research/story/the-evolution-of-graphrag-advancing-systems-and-evaluation-together/",
+    "date": "2026-11-17",
+    "notes": "Lightweight GraphRAG Zero; no LLM at index time, embedding-geometry retrieval."
+  },
+  {
+    "id": "skills-over-mcp-host",
+    "type": "product",
+    "title": "Skills Over MCP — host any GitHub skill repo as MCP",
+    "url": "https://skillsovermcp.com/",
+    "date": "2026-11-30",
+    "notes": "Public hosting turning SKILL.md repos into MCP servers."
+  }
+]
