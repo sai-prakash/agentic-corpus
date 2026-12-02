@@ -1,0 +1,42 @@
+[
+  {
+    "id": "arxiv-2611.40368",
+    "type": "paper",
+    "title": "Everything Is a Commit: git-harness, a Git-Native Coding Agent Harness",
+    "url": "https://arxiv.org/abs/2611.40368",
+    "date": "2026-11-30",
+    "notes": "Git-native harness; five version-control subsystems mapped to Git objects; Terminal-Bench numbers."
+  },
+  {
+    "id": "gh-git-harness",
+    "type": "repo",
+    "title": "HJSang/git-harness",
+    "url": "https://github.com/HJSang/git-harness",
+    "date": "2026-11-30",
+    "notes": "Zero-dependency Node.js implementation; benchmarks and design docs."
+  },
+  {
+    "id": "blog-aiven-context",
+    "type": "blog",
+    "title": "Introducing Aiven Context: Making agents trustworthy on production data",
+    "url": "https://aiven.io/blog/introducing-aiven-context",
+    "date": "2026-12-01",
+    "notes": "Three-layer context (cataloged, operational, agentic) served over MCP."
+  },
+  {
+    "id": "x-aiven-context",
+    "type": "post",
+    "title": "Aiven Context early preview announcement",
+    "url": "https://x.com/aiven_io/status/2127764906938421283",
+    "date": "2026-12-01",
+    "notes": "Official X post on catalog + lineage over MCP."
+  },
+  {
+    "id": "arxiv-2611.39978",
+    "type": "paper",
+    "title": "A Data-Isolated Agent Harness for Analytical Workflows",
+    "url": "https://arxiv.org/abs/2611.39978",
+    "date": "2026-11-29",
+    "notes": "Separates procedure construction from private-data execution; MCP + Skills demo. Single source, not promoted."
+  }
+]
