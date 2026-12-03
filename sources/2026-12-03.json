@@ -1,0 +1,26 @@
+[
+  {
+    "id": "arxiv-2612.01681",
+    "type": "paper",
+    "title": "Self-Context: Graph-Based Context Self-Management for Long-Horizon Agents",
+    "url": "https://arxiv.org/abs/2612.01681",
+    "date": "2026-12-01",
+    "notes": "Editable working graph + reversible fold/unfold history; gains on BrowseComp-Plus, Terminal-Bench 2.1, QwenClawBench."
+  },
+  {
+    "id": "gh-self-context",
+    "type": "repo",
+    "title": "XMUDeepLIT/Self-Context",
+    "url": "https://github.com/XMUDeepLIT/Self-Context",
+    "date": "2026-12-01",
+    "notes": "Open-source implementation, benchmarks, and bilingual docs."
+  },
+  {
+    "id": "x-self-context-announce",
+    "type": "post",
+    "title": "Author thread on Self-Context results",
+    "url": "https://x.com/vintcessun/status/2128059618811142312",
+    "date": "2026-12-02",
+    "notes": "Detailed results summary and links to paper, GitHub, project page."
+  }
+]

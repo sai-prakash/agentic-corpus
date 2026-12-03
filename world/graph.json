@@ -1,19 +1,20 @@
 {
   "nodes": [
-    {"id": "agent-harness", "label": "Agent harness", "heat": 5, "updated": "2026-12-02"},
+    {"id": "agent-harness", "label": "Agent harness", "heat": 5, "updated": "2026-12-03"},
     {"id": "memory-lifecycle", "label": "Memory lifecycle", "heat": 5, "updated": "2026-11-23"},
     {"id": "home", "label": "HoMe harness optimization", "heat": 5, "updated": "2026-11-28"},
     {"id": "task-memory", "label": "TASK Memory", "heat": 4, "updated": "2026-11-28"},
     {"id": "pax-pluggable-harness", "label": "Pax pluggable harness", "heat": 4, "updated": "2026-11-28"},
     {"id": "neptune-graph-sessions", "label": "Neptune Graph Sessions", "heat": 4, "updated": "2026-11-29"},
     {"id": "hyperharness", "label": "HyperHarness", "heat": 4, "updated": "2026-11-29"},
-    {"id": "context-graph", "label": "Context graph", "heat": 3, "updated": "2026-11-29"},
+    {"id": "context-graph", "label": "Context graph", "heat": 3, "updated": "2026-12-03"},
     {"id": "graph-engineering", "label": "Graph engineering", "heat": 3, "updated": "2026-12-01"},
-    {"id": "model-driven-context", "label": "Model-driven context", "heat": 4, "updated": "2026-11-30"},
+    {"id": "model-driven-context", "label": "Model-driven context", "heat": 4, "updated": "2026-12-03"},
     {"id": "code-mode-mcp", "label": "Code-mode MCP", "heat": 4, "updated": "2026-12-01"},
     {"id": "mcp-search-gateway", "label": "MCP search gateway", "heat": 4, "updated": "2026-12-01"},
     {"id": "git-harness", "label": "git-harness", "heat": 5, "updated": "2026-12-02"},
-    {"id": "aiven-context", "label": "Aiven Context", "heat": 4, "updated": "2026-12-02"}
+    {"id": "aiven-context", "label": "Aiven Context", "heat": 4, "updated": "2026-12-02"},
+    {"id": "self-context", "label": "Self-Context", "heat": 5, "updated": "2026-12-03"}
   ],
   "edges": [
     {"source": "home", "target": "memory-lifecycle", "source_id": "arxiv-2611.34624"},
@@ -40,6 +41,10 @@
     {"source": "git-harness", "target": "agent-harness", "source_id": "arxiv-2611.40368"},
     {"source": "git-harness", "target": "agent-harness", "source_id": "gh-git-harness"},
     {"source": "aiven-context", "target": "agent-harness", "source_id": "blog-aiven-context"},
-    {"source": "aiven-context", "target": "context-graph", "source_id": "blog-aiven-context"}
+    {"source": "aiven-context", "target": "context-graph", "source_id": "blog-aiven-context"},
+    {"source": "self-context", "target": "agent-harness", "source_id": "arxiv-2612.01681"},
+    {"source": "self-context", "target": "context-graph", "source_id": "arxiv-2612.01681"},
+    {"source": "self-context", "target": "agent-harness", "source_id": "gh-self-context"},
+    {"source": "self-context", "target": "model-driven-context", "source_id": "arxiv-2612.01681"}
   ]
 }
