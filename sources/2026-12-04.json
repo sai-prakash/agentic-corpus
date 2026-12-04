@@ -1,0 +1,50 @@
+[
+  {
+    "id": "arxiv-2612.02442",
+    "type": "paper",
+    "title": "Freehand: The Bitter Lesson Comes to Agent Harnesses",
+    "url": "https://arxiv.org/abs/2612.02442",
+    "date": "2026-12-01",
+    "notes": "Minimal harness (shell + self-managed memory + meter) beats first-party harnesses on frontier models."
+  },
+  {
+    "id": "gh-freehand",
+    "type": "repo",
+    "title": "microsoft/FreeHand",
+    "url": "https://github.com/microsoft/FreeHand",
+    "date": "2026-12-01",
+    "notes": "Open-source implementation and project page."
+  },
+  {
+    "id": "blog-hatchery-bitter",
+    "type": "post",
+    "title": "The bitter lesson for agent memory",
+    "url": "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory",
+    "date": "2026-12-02",
+    "notes": "SQL over immutable event logs as SOTA memory; scales with intelligence."
+  },
+  {
+    "id": "x-bitter-memory",
+    "type": "post",
+    "title": "june thread on bitter lesson for agent memory",
+    "url": "https://x.com/arjunkmrm/status/2128150195246661867",
+    "date": "2026-12-02",
+    "notes": "High-engagement announcement; independent corroboration of log-search results."
+  },
+  {
+    "id": "arxiv-2611.38998",
+    "type": "paper",
+    "title": "Multi-Agent Harness Optimization Across Node, Edge, and Graph",
+    "url": "https://arxiv.org/abs/2611.38998",
+    "date": "2026-12-02",
+    "notes": "MASH framework for multi-level harness optimization."
+  },
+  {
+    "id": "x-freehand-dair",
+    "type": "post",
+    "title": "DAIR.AI on Freehand",
+    "url": "https://x.com/dair_ai/status/2128148440840544678",
+    "date": "2026-12-02",
+    "notes": "High-engagement summary of the Freehand paper."
+  }
+]

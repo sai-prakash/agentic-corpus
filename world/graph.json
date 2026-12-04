@@ -1,7 +1,7 @@
 {
   "nodes": [
-    {"id": "agent-harness", "label": "Agent harness", "heat": 5, "updated": "2026-12-03"},
-    {"id": "memory-lifecycle", "label": "Memory lifecycle", "heat": 5, "updated": "2026-11-23"},
+    {"id": "agent-harness", "label": "Agent harness", "heat": 5, "updated": "2026-12-04"},
+    {"id": "memory-lifecycle", "label": "Memory lifecycle", "heat": 5, "updated": "2026-12-04"},
     {"id": "home", "label": "HoMe harness optimization", "heat": 5, "updated": "2026-11-28"},
     {"id": "task-memory", "label": "TASK Memory", "heat": 4, "updated": "2026-11-28"},
     {"id": "pax-pluggable-harness", "label": "Pax pluggable harness", "heat": 4, "updated": "2026-11-28"},
@@ -14,7 +14,10 @@
     {"id": "mcp-search-gateway", "label": "MCP search gateway", "heat": 4, "updated": "2026-12-01"},
     {"id": "git-harness", "label": "git-harness", "heat": 5, "updated": "2026-12-02"},
     {"id": "aiven-context", "label": "Aiven Context", "heat": 4, "updated": "2026-12-02"},
-    {"id": "self-context", "label": "Self-Context", "heat": 5, "updated": "2026-12-03"}
+    {"id": "self-context", "label": "Self-Context", "heat": 5, "updated": "2026-12-03"},
+    {"id": "freehand", "label": "Freehand", "heat": 5, "updated": "2026-12-04"},
+    {"id": "event-log-memory", "label": "Event-log memory", "heat": 4, "updated": "2026-12-04"},
+    {"id": "mash", "label": "MASH", "heat": 4, "updated": "2026-12-04"}
   ],
   "edges": [
     {"source": "home", "target": "memory-lifecycle", "source_id": "arxiv-2611.34624"},
@@ -45,6 +48,11 @@
     {"source": "self-context", "target": "agent-harness", "source_id": "arxiv-2612.01681"},
     {"source": "self-context", "target": "context-graph", "source_id": "arxiv-2612.01681"},
     {"source": "self-context", "target": "agent-harness", "source_id": "gh-self-context"},
-    {"source": "self-context", "target": "model-driven-context", "source_id": "arxiv-2612.01681"}
+    {"source": "self-context", "target": "model-driven-context", "source_id": "arxiv-2612.01681"},
+    {"source": "freehand", "target": "agent-harness", "source_id": "arxiv-2612.02442"},
+    {"source": "freehand", "target": "agent-harness", "source_id": "gh-freehand"},
+    {"source": "event-log-memory", "target": "memory-lifecycle", "source_id": "blog-hatchery-bitter"},
+    {"source": "event-log-memory", "target": "memory-lifecycle", "source_id": "x-bitter-memory"},
+    {"source": "mash", "target": "agent-harness", "source_id": "arxiv-2611.38998"}
   ]
 }
