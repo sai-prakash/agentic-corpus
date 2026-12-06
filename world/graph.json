@@ -1,14 +1,14 @@
 {
   "nodes": [
-    {"id": "agent-harness", "label": "Agent harness", "heat": 5, "updated": "2026-12-04"},
+    {"id": "agent-harness", "label": "Agent harness", "heat": 5, "updated": "2026-12-06"},
     {"id": "memory-lifecycle", "label": "Memory lifecycle", "heat": 5, "updated": "2026-12-04"},
     {"id": "home", "label": "HoMe harness optimization", "heat": 5, "updated": "2026-11-28"},
     {"id": "task-memory", "label": "TASK Memory", "heat": 4, "updated": "2026-11-28"},
     {"id": "pax-pluggable-harness", "label": "Pax pluggable harness", "heat": 4, "updated": "2026-11-28"},
     {"id": "neptune-graph-sessions", "label": "Neptune Graph Sessions", "heat": 4, "updated": "2026-11-29"},
     {"id": "hyperharness", "label": "HyperHarness", "heat": 4, "updated": "2026-11-29"},
-    {"id": "context-graph", "label": "Context graph", "heat": 3, "updated": "2026-12-03"},
-    {"id": "graph-engineering", "label": "Graph engineering", "heat": 3, "updated": "2026-12-01"},
+    {"id": "context-graph", "label": "Context graph", "heat": 4, "updated": "2026-12-06"},
+    {"id": "graph-engineering", "label": "Graph engineering", "heat": 4, "updated": "2026-12-06"},
     {"id": "model-driven-context", "label": "Model-driven context", "heat": 4, "updated": "2026-12-03"},
     {"id": "code-mode-mcp", "label": "Code-mode MCP", "heat": 4, "updated": "2026-12-01"},
     {"id": "mcp-search-gateway", "label": "MCP search gateway", "heat": 4, "updated": "2026-12-01"},
@@ -17,7 +17,9 @@
     {"id": "self-context", "label": "Self-Context", "heat": 5, "updated": "2026-12-03"},
     {"id": "freehand", "label": "Freehand", "heat": 5, "updated": "2026-12-04"},
     {"id": "event-log-memory", "label": "Event-log memory", "heat": 4, "updated": "2026-12-04"},
-    {"id": "mash", "label": "MASH", "heat": 4, "updated": "2026-12-04"}
+    {"id": "mash", "label": "MASH", "heat": 4, "updated": "2026-12-04"},
+    {"id": "perdura", "label": "Perdura state runtime", "heat": 5, "updated": "2026-12-06"},
+    {"id": "agentic-graphrag", "label": "Agentic GraphRAG patterns", "heat": 4, "updated": "2026-12-06"}
   ],
   "edges": [
     {"source": "home", "target": "memory-lifecycle", "source_id": "arxiv-2611.34624"},
@@ -53,6 +55,11 @@
     {"source": "freehand", "target": "agent-harness", "source_id": "gh-freehand"},
     {"source": "event-log-memory", "target": "memory-lifecycle", "source_id": "blog-hatchery-bitter"},
     {"source": "event-log-memory", "target": "memory-lifecycle", "source_id": "x-bitter-memory"},
-    {"source": "mash", "target": "agent-harness", "source_id": "arxiv-2611.38998"}
+    {"source": "mash", "target": "agent-harness", "source_id": "arxiv-2611.38998"},
+    {"source": "perdura", "target": "agent-harness", "source_id": "arxiv-2612.05288"},
+    {"source": "perdura", "target": "agent-harness", "source_id": "gh-perdura"},
+    {"source": "agentic-graphrag", "target": "context-graph", "source_id": "tds-agentic-graphrag"},
+    {"source": "agentic-graphrag", "target": "graph-engineering", "source_id": "x-yotg-agentic-graphrag"},
+    {"source": "agentic-graphrag", "target": "context-graph", "source_id": "x-yotg-agentic-graphrag"}
   ]
 }

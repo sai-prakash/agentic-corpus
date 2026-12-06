@@ -1,0 +1,42 @@
+[
+  {
+    "id": "arxiv-2612.05288",
+    "type": "paper",
+    "title": "Perdura: The Model Decides, the Runtime Keeps State",
+    "url": "https://arxiv.org/abs/2612.05288",
+    "date": "2026-12-03",
+    "notes": "CodeAct harness whose runtime owns program state (ledger + namespace + work lifecycle) and projects it; score-cost Pareto in 7/8 settings."
+  },
+  {
+    "id": "gh-perdura",
+    "type": "repo",
+    "title": "R0k1e/perdura-agent",
+    "url": "https://github.com/R0k1e/perdura-agent",
+    "date": "2026-12-03",
+    "notes": "Open-source Perdura implementation."
+  },
+  {
+    "id": "tds-agentic-graphrag",
+    "type": "post",
+    "title": "A practitioner’s guide to 6 agentic GraphRAG patterns",
+    "url": "https://towardsdatascience.com/a-practitioners-guide-to-6-agentic-graphrag-patterns/",
+    "date": "2026-11-15",
+    "notes": "Partha Sarkar; six patterns that turn static GraphRAG into living context graphs with operational memory."
+  },
+  {
+    "id": "x-yotg-agentic-graphrag",
+    "type": "post",
+    "title": "Year of the Graph on 6 Agentic GraphRAG patterns",
+    "url": "https://x.com/TheYotg/status/2128812602591461488",
+    "date": "2026-12-04",
+    "notes": "High-engagement amplification of the Sarkar patterns; independent signal."
+  },
+  {
+    "id": "x-diva-roadmap",
+    "type": "post",
+    "title": "diva on agent harness roadmap including Perdura",
+    "url": "https://x.com/divaagurlxw/status/2128754524705939513",
+    "date": "2026-12-04",
+    "notes": "High-bookmark thread citing Perdura for state ownership and Hatchery event-log memory."
+  }
+]
