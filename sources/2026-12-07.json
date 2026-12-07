@@ -1,0 +1,66 @@
+[
+  {
+    "id": "ibm-kg-r1",
+    "type": "paper",
+    "title": "Efficient and Transferable Agentic Knowledge Graph RAG via Reinforcement Learning (KG-R1)",
+    "url": "https://research.ibm.com/publications/efficient-and-transferable-agentic-knowledge-graph-rag-via-reinforcement-learning",
+    "date": "2026-12-06",
+    "notes": "NeurIPS 2026; single RL-trained agent treats KG as environment; efficiency and cross-KG transfer with 3B model."
+  },
+  {
+    "id": "gh-kg-r1-junhong",
+    "type": "repo",
+    "title": "junhongmit/KG-R1",
+    "url": "https://github.com/junhongmit/KG-R1",
+    "date": "2026-12-06",
+    "notes": "Open implementation of KG-R1 framework (veRL, schema-agnostic server)."
+  },
+  {
+    "id": "gh-kg-r1-jinyeop",
+    "type": "repo",
+    "title": "Jinyeop3110/KG-R1",
+    "url": "https://github.com/Jinyeop3110/KG-R1",
+    "date": "2026-12-06",
+    "notes": "Alternative public implementation / mirror of the KG-R1 system."
+  },
+  {
+    "id": "arxiv-2604.17870",
+    "type": "paper",
+    "title": "GraSP: Graph-Structured Skill Compositions for LLM Agents",
+    "url": "https://arxiv.org/abs/2604.17870",
+    "date": "2026-04-20",
+    "notes": "Executable skill graph with compilation, node verification, and typed repair; production deployment noted."
+  },
+  {
+    "id": "arxiv-2605.10064",
+    "type": "paper",
+    "title": "MAGE: Multi-Agent Self-Evolution with Co-Evolutionary Knowledge Graphs",
+    "url": "https://arxiv.org/abs/2605.10064",
+    "date": "2026-12-03",
+    "notes": "Four-subgraph co-evolutionary KG for frozen-backbone self-evolution; NeurIPS 2026 poster."
+  },
+  {
+    "id": "gh-mage",
+    "type": "repo",
+    "title": "RuiyiYang01/mage-alg",
+    "url": "https://github.com/RuiyiYang01/mage-alg",
+    "date": "2026-12-03",
+    "notes": "Code release for MAGE."
+  },
+  {
+    "id": "arxiv-2612.05065",
+    "type": "paper",
+    "title": "EDGAR: Experience- and Graph-Guided Recovery for Agentic Reasoning",
+    "url": "https://arxiv.org/abs/2612.05065",
+    "date": "2026-12-03",
+    "notes": "Dependency graph + fact ledger + learned controller for budget-aware recovery."
+  },
+  {
+    "id": "x-skills-packs",
+    "type": "post",
+    "title": "Vendor skill packs via npx skills add",
+    "url": "https://x.com/hodu382759/status/2129752900801081577",
+    "date": "2026-12-07",
+    "notes": "High-engagement list of official Vercel/Anthropic/Cloudflare/etc. skill packs; packaging signal only."
+  }
+]

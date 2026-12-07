@@ -1,14 +1,14 @@
 {
   "nodes": [
-    {"id": "agent-harness", "label": "Agent harness", "heat": 5, "updated": "2026-12-06"},
+    {"id": "agent-harness", "label": "Agent harness", "heat": 5, "updated": "2026-12-07"},
     {"id": "memory-lifecycle", "label": "Memory lifecycle", "heat": 5, "updated": "2026-12-04"},
     {"id": "home", "label": "HoMe harness optimization", "heat": 5, "updated": "2026-11-28"},
     {"id": "task-memory", "label": "TASK Memory", "heat": 4, "updated": "2026-11-28"},
     {"id": "pax-pluggable-harness", "label": "Pax pluggable harness", "heat": 4, "updated": "2026-11-28"},
     {"id": "neptune-graph-sessions", "label": "Neptune Graph Sessions", "heat": 4, "updated": "2026-11-29"},
     {"id": "hyperharness", "label": "HyperHarness", "heat": 4, "updated": "2026-11-29"},
-    {"id": "context-graph", "label": "Context graph", "heat": 4, "updated": "2026-12-06"},
-    {"id": "graph-engineering", "label": "Graph engineering", "heat": 4, "updated": "2026-12-06"},
+    {"id": "context-graph", "label": "Context graph", "heat": 4, "updated": "2026-12-07"},
+    {"id": "graph-engineering", "label": "Graph engineering", "heat": 4, "updated": "2026-12-07"},
     {"id": "model-driven-context", "label": "Model-driven context", "heat": 4, "updated": "2026-12-03"},
     {"id": "code-mode-mcp", "label": "Code-mode MCP", "heat": 4, "updated": "2026-12-01"},
     {"id": "mcp-search-gateway", "label": "MCP search gateway", "heat": 4, "updated": "2026-12-01"},
@@ -19,7 +19,11 @@
     {"id": "event-log-memory", "label": "Event-log memory", "heat": 4, "updated": "2026-12-04"},
     {"id": "mash", "label": "MASH", "heat": 4, "updated": "2026-12-04"},
     {"id": "perdura", "label": "Perdura state runtime", "heat": 5, "updated": "2026-12-06"},
-    {"id": "agentic-graphrag", "label": "Agentic GraphRAG patterns", "heat": 4, "updated": "2026-12-06"}
+    {"id": "agentic-graphrag", "label": "Agentic GraphRAG patterns", "heat": 4, "updated": "2026-12-06"},
+    {"id": "kg-r1", "label": "KG-R1 single-agent KG-RAG", "heat": 4, "updated": "2026-12-07"},
+    {"id": "grasp", "label": "GraSP skill graph", "heat": 4, "updated": "2026-12-07"},
+    {"id": "mage", "label": "MAGE co-evolutionary KG", "heat": 4, "updated": "2026-12-07"},
+    {"id": "edgar", "label": "EDGAR graph-guided recovery", "heat": 4, "updated": "2026-12-07"}
   ],
   "edges": [
     {"source": "home", "target": "memory-lifecycle", "source_id": "arxiv-2611.34624"},
@@ -60,6 +64,16 @@
     {"source": "perdura", "target": "agent-harness", "source_id": "gh-perdura"},
     {"source": "agentic-graphrag", "target": "context-graph", "source_id": "tds-agentic-graphrag"},
     {"source": "agentic-graphrag", "target": "graph-engineering", "source_id": "x-yotg-agentic-graphrag"},
-    {"source": "agentic-graphrag", "target": "context-graph", "source_id": "x-yotg-agentic-graphrag"}
+    {"source": "agentic-graphrag", "target": "context-graph", "source_id": "x-yotg-agentic-graphrag"},
+    {"source": "kg-r1", "target": "agent-harness", "source_id": "ibm-kg-r1"},
+    {"source": "kg-r1", "target": "agent-harness", "source_id": "gh-kg-r1-junhong"},
+    {"source": "kg-r1", "target": "context-graph", "source_id": "ibm-kg-r1"},
+    {"source": "grasp", "target": "agent-harness", "source_id": "arxiv-2604.17870"},
+    {"source": "grasp", "target": "graph-engineering", "source_id": "arxiv-2604.17870"},
+    {"source": "mage", "target": "agent-harness", "source_id": "arxiv-2605.10064"},
+    {"source": "mage", "target": "context-graph", "source_id": "arxiv-2605.10064"},
+    {"source": "mage", "target": "memory-lifecycle", "source_id": "gh-mage"},
+    {"source": "edgar", "target": "agent-harness", "source_id": "arxiv-2612.05065"},
+    {"source": "edgar", "target": "graph-engineering", "source_id": "arxiv-2612.05065"}
   ]
 }
