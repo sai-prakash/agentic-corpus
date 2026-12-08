@@ -1,0 +1,34 @@
+[
+  {
+    "id": "letter-interoperable-context",
+    "type": "statement",
+    "title": "Interoperable Context letter",
+    "url": "https://interoperable-context.org/letter",
+    "date": "2026-12-07",
+    "notes": "Joint commitment by OpenAI, Microsoft, Nvidia, Notion to portable skills/plugins/instructions/docs via MCP/AGENTS.md/Agent Skills/Agent Plugins; memories and chat history explicitly out of scope."
+  },
+  {
+    "id": "x-ivan-interoperable",
+    "type": "post",
+    "title": "Ivan Zhao announces Interoperable Context working group",
+    "url": "https://x.com/ivanhzhao/status/2129992661776175355",
+    "date": "2026-12-07",
+    "notes": "‘Customers’ context belongs to customers… work across every model and every agent.’ Open to industry."
+  },
+  {
+    "id": "x-kepano-file-over-app",
+    "type": "post",
+    "title": "kepano: Interoperability requires no permission",
+    "url": "https://x.com/kepano/status/2130033730664452365",
+    "date": "2026-12-07",
+    "notes": "Counterpoint: true interoperability is local plain-text files (Markdown/JSON/SQLite) readable offline; consortium standards are still permissioned access."
+  },
+  {
+    "id": "news-interoperable-coverage",
+    "type": "article",
+    "title": "Multiple reports on the Interoperable Context letter",
+    "url": "https://aiholics.com/openai-microsoft-nvidia-notion-interoperable-context/",
+    "date": "2026-12-07",
+    "notes": "Independent coverage confirming scope (skills, docs, knowledge bases) and carve-outs (memories, chat history)."
+  }
+]
