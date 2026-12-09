@@ -1,0 +1,42 @@
+[
+  {
+    "id": "blog-unhobbling-harnesses",
+    "type": "article",
+    "title": "Unhobbling agent harnesses",
+    "url": "https://claude.dev/blog/unhobbling-agent-harnesses/",
+    "date": "2026-12-08",
+    "notes": "Lance Martin, Anthropic Playbooks. Nine anti-patterns; Claude Code >80 % system-prompt cut with no coding-eval drop; ships prompt-audit and harness-audit; toy support-desk numbers explicitly illustrative."
+  },
+  {
+    "id": "x-claudedevs-unhobbling",
+    "type": "post",
+    "title": "ClaudeDevs announces unhobbling post and skill",
+    "url": "https://x.com/ClaudeDevs/status/2130377920824877172",
+    "date": "2026-12-08",
+    "notes": "Official announcement linking the blog and the skill that finds and fixes the listed anti-patterns."
+  },
+  {
+    "id": "skill-claude-api-audit",
+    "type": "repo",
+    "title": "anthropics/skills claude-api harness-audit and prompt-audit",
+    "url": "https://github.com/anthropics/skills/blob/main/skills/claude-api/shared/harness-audit.md",
+    "date": "2026-12-08",
+    "notes": "Public skill specs (~75 KB harness-audit, ~94 KB prompt-audit) that implement the audit commands."
+  },
+  {
+    "id": "news-tns-unhobbling",
+    "type": "article",
+    "title": "Anthropic cut over 80 % of Claude Code’s system prompt…",
+    "url": "https://thenewstack.io/anthropic-claude-harness-audit/",
+    "date": "2026-12-08",
+    "notes": "Independent coverage confirming the prompt cut, the audit commands, the toy-benchmark caveats, and the contrast with Freehand."
+  },
+  {
+    "id": "arxiv-hive-latent-graph",
+    "type": "paper",
+    "title": "HIVE: Graph-Valued Probabilistic Latent Memory for Cooperative Multi-Agent Language Models",
+    "url": "https://arxiv.org/abs/2612.11675",
+    "date": "2026-12-07",
+    "notes": "Architectural and mathematical preprint; empirical evaluation ongoing. Marked heat 3, not promoted to concept."
+  }
+]

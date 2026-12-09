@@ -1,0 +1,11 @@
+# harness-unhobbling
+
+On 8 December 2026 Anthropic’s Lance Martin published the playbook “Unhobbling agent harnesses.” The argument is that much of the structure teams added to compensate for weaker models — verification rituals (“double-check after every refund”), intermediate reviewers on every tool call, forced delegation to specialist sub-agents, reasoning scaffolds, fixed process scripts, narrow single-purpose tools, undersized token budgets, hidden time limits, and effort boosters — becomes a tax once the model can check its own work and plan over longer horizons. Claude Code already removed more than 80 % of its system prompt for the Opus 5 / Fable 5 generation with no measurable drop on coding evaluations. The same post ships three commands inside the public claude-api skill (`/doctor prompt-audit`, `/claude-api prompt-audit`, `/claude-api harness-audit`) that scan prompts, tool descriptions, skills, and harness code for the listed anti-patterns and propose diffs. On Anthropic’s self-planted toy support-desk benchmark the audits reduced cost per ticket by about 23 % and raised accuracy by about 0.8 points; the authors explicitly label the result illustrative.
+
+Contrast: structure that once patched a capability gap is not the same as the structure a frontier model still needs. Freehand (already in the graph) returns almost every decision to the model and wins on frontier models; unhobbling keeps the hard boundaries, required approvals, resource backstops, and domain rules that explain themselves while deleting the rest. The amount of useful structure moves with each model generation.
+
+Sources: Lance Martin, “Unhobbling agent harnesses,” claude.dev, 8 Dec 2026; ClaudeDevs announcement post; anthropics/skills repo (harness-audit.md and prompt-audit.md); The New Stack coverage 8 Dec; multiple independent X threads confirming the 80 % prompt cut and the audit commands.
+
+Heat: 5.
+
+Lab: take any Claude Code project or a small custom harness, run the three audit commands, then deliberately re-introduce one anti-pattern (for example a mandatory specialist sub-agent or a per-tool reviewer), and measure token cost plus success rate on a tiny fixed eval before and after the removal. Document which boundaries you deliberately left in place.

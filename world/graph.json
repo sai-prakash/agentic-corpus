@@ -1,6 +1,6 @@
 {
   "nodes": [
-    {"id": "agent-harness", "label": "Agent harness", "heat": 5, "updated": "2026-12-08"},
+    {"id": "agent-harness", "label": "Agent harness", "heat": 5, "updated": "2026-12-09"},
     {"id": "memory-lifecycle", "label": "Memory lifecycle", "heat": 5, "updated": "2026-12-04"},
     {"id": "home", "label": "HoMe harness optimization", "heat": 5, "updated": "2026-11-28"},
     {"id": "task-memory", "label": "TASK Memory", "heat": 4, "updated": "2026-11-28"},
@@ -24,7 +24,8 @@
     {"id": "grasp", "label": "GraSP skill graph", "heat": 4, "updated": "2026-12-07"},
     {"id": "mage", "label": "MAGE co-evolutionary KG", "heat": 4, "updated": "2026-12-07"},
     {"id": "edgar", "label": "EDGAR graph-guided recovery", "heat": 4, "updated": "2026-12-07"},
-    {"id": "interoperable-context", "label": "Interoperable context", "heat": 4, "updated": "2026-12-08"}
+    {"id": "interoperable-context", "label": "Interoperable context", "heat": 4, "updated": "2026-12-08"},
+    {"id": "harness-unhobbling", "label": "Harness unhobbling", "heat": 5, "updated": "2026-12-09"}
   ],
   "edges": [
     {"source": "home", "target": "memory-lifecycle", "source_id": "arxiv-2611.34624"},
@@ -77,6 +78,9 @@
     {"source": "edgar", "target": "agent-harness", "source_id": "arxiv-2612.05065"},
     {"source": "edgar", "target": "graph-engineering", "source_id": "arxiv-2612.05065"},
     {"source": "interoperable-context", "target": "agent-harness", "source_id": "letter-interoperable-context"},
-    {"source": "interoperable-context", "target": "code-mode-mcp", "source_id": "letter-interoperable-context"}
+    {"source": "interoperable-context", "target": "code-mode-mcp", "source_id": "letter-interoperable-context"},
+    {"source": "harness-unhobbling", "target": "agent-harness", "source_id": "blog-unhobbling-harnesses"},
+    {"source": "harness-unhobbling", "target": "freehand", "source_id": "blog-unhobbling-harnesses"},
+    {"source": "harness-unhobbling", "target": "agent-harness", "source_id": "skill-claude-api-audit"}
   ]
 }
