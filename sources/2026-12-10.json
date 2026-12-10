@@ -1,0 +1,58 @@
+[
+  {
+    "id": "blog-adk-kotlin-20",
+    "type": "article",
+    "title": "Announcing ADK for Kotlin 2.0: Graph-Based Workflows and Production-Ready Agents for the JVM",
+    "url": "https://developers.googleblog.com/announcing-adk-for-kotlin-20-graph-based-workflows-and-production-ready-agents-for-the-jvm/",
+    "date": "2026-12-09",
+    "notes": "Guillaume Laforge. Graph-based workflows with Kotlin DSL, typed nodes, coroutines, MCP toolset on JVM+Android, 26 examples."
+  },
+  {
+    "id": "gh-adk-kotlin",
+    "type": "repo",
+    "title": "google/adk-kotlin",
+    "url": "https://github.com/google/adk-kotlin",
+    "date": "2026-12-09",
+    "notes": "2.0.0 release; graph workflows, live workflows, examples under examples/workflow."
+  },
+  {
+    "id": "docs-adk-graphs",
+    "type": "docs",
+    "title": "Graph-based agent workflows (ADK)",
+    "url": "https://adk.dev/graphs/",
+    "date": "2026-12-09",
+    "notes": "Official docs; Kotlin section shows workflow, node, chain, routes. Supported in Python/TS/Go/Kotlin 2.0.0."
+  },
+  {
+    "id": "arxiv-mur2",
+    "type": "paper",
+    "title": "MuR2: Mutually Guided Retrieval and Reasoning in GraphRAG for Knowledge Graph Question Answering",
+    "url": "https://arxiv.org/abs/2612.10481",
+    "date": "2026-12-07",
+    "notes": "Language semantics guide GNN retrieval; retrieved relations guide LLM question decomposition. Reported SOTA H@1/F1 among compared GraphRAG methods on WebQSP and CWQ. Heat 4 paper; single primary source so far."
+  },
+  {
+    "id": "x-evals-protocol",
+    "type": "post",
+    "title": "Request for open evals protocol like MCP",
+    "url": "https://x.com/faridsabitov/status/2130846077867991455",
+    "date": "2026-12-10",
+    "notes": "Datasets, traces, evals and annotations locked per vendor. Heat 2 signal."
+  },
+  {
+    "id": "x-hivedock",
+    "type": "post",
+    "title": "HiveDock unifies agent memory/Skills/MCP configs",
+    "url": "https://x.com/Ryrenz/status/2130845650052960343",
+    "date": "2026-12-10",
+    "notes": "Desktop app claim for Claude Code, Codex and 11 agents. Heat 2; part of a larger pattern of config-unification tools."
+  },
+  {
+    "id": "dev-dual-tier-graphrag",
+    "type": "article",
+    "title": "Solving Vector Semantic Drift: Building GraphRAG Memory for AI Agents",
+    "url": "https://dev.to/techjunky94/solving-vector-semantic-drift-building-graphrag-memory-for-ai-agents-kmi",
+    "date": "2026-12-08",
+    "notes": "Practitioner dual-tier (episodic + semantic) GraphRAG memory sketch. Heat 3 single-source guide."
+  }
+]

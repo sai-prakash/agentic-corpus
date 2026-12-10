@@ -1,6 +1,6 @@
 {
   "nodes": [
-    {"id": "agent-harness", "label": "Agent harness", "heat": 5, "updated": "2026-12-09"},
+    {"id": "agent-harness", "label": "Agent harness", "heat": 5, "updated": "2026-12-10"},
     {"id": "memory-lifecycle", "label": "Memory lifecycle", "heat": 5, "updated": "2026-12-04"},
     {"id": "home", "label": "HoMe harness optimization", "heat": 5, "updated": "2026-11-28"},
     {"id": "task-memory", "label": "TASK Memory", "heat": 4, "updated": "2026-11-28"},
@@ -8,7 +8,7 @@
     {"id": "neptune-graph-sessions", "label": "Neptune Graph Sessions", "heat": 4, "updated": "2026-11-29"},
     {"id": "hyperharness", "label": "HyperHarness", "heat": 4, "updated": "2026-11-29"},
     {"id": "context-graph", "label": "Context graph", "heat": 4, "updated": "2026-12-07"},
-    {"id": "graph-engineering", "label": "Graph engineering", "heat": 4, "updated": "2026-12-07"},
+    {"id": "graph-engineering", "label": "Graph engineering", "heat": 5, "updated": "2026-12-10"},
     {"id": "model-driven-context", "label": "Model-driven context", "heat": 4, "updated": "2026-12-03"},
     {"id": "code-mode-mcp", "label": "Code-mode MCP", "heat": 4, "updated": "2026-12-08"},
     {"id": "mcp-search-gateway", "label": "MCP search gateway", "heat": 4, "updated": "2026-12-01"},
@@ -25,7 +25,8 @@
     {"id": "mage", "label": "MAGE co-evolutionary KG", "heat": 4, "updated": "2026-12-07"},
     {"id": "edgar", "label": "EDGAR graph-guided recovery", "heat": 4, "updated": "2026-12-07"},
     {"id": "interoperable-context", "label": "Interoperable context", "heat": 4, "updated": "2026-12-08"},
-    {"id": "harness-unhobbling", "label": "Harness unhobbling", "heat": 5, "updated": "2026-12-09"}
+    {"id": "harness-unhobbling", "label": "Harness unhobbling", "heat": 5, "updated": "2026-12-09"},
+    {"id": "adk-graph-workflows", "label": "ADK graph workflows", "heat": 5, "updated": "2026-12-10"}
   ],
   "edges": [
     {"source": "home", "target": "memory-lifecycle", "source_id": "arxiv-2611.34624"},
@@ -81,6 +82,10 @@
     {"source": "interoperable-context", "target": "code-mode-mcp", "source_id": "letter-interoperable-context"},
     {"source": "harness-unhobbling", "target": "agent-harness", "source_id": "blog-unhobbling-harnesses"},
     {"source": "harness-unhobbling", "target": "freehand", "source_id": "blog-unhobbling-harnesses"},
-    {"source": "harness-unhobbling", "target": "agent-harness", "source_id": "skill-claude-api-audit"}
+    {"source": "harness-unhobbling", "target": "agent-harness", "source_id": "skill-claude-api-audit"},
+    {"source": "adk-graph-workflows", "target": "graph-engineering", "source_id": "blog-adk-kotlin-20"},
+    {"source": "adk-graph-workflows", "target": "agent-harness", "source_id": "blog-adk-kotlin-20"},
+    {"source": "adk-graph-workflows", "target": "agent-harness", "source_id": "gh-adk-kotlin"},
+    {"source": "adk-graph-workflows", "target": "graph-engineering", "source_id": "docs-adk-graphs"}
   ]
 }
