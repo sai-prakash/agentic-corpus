@@ -1,0 +1,58 @@
+[
+  {
+    "id": "anthropic-skills-over-mcp",
+    "type": "article",
+    "title": "MCP servers can now ship skills, run tasks, and more with Claude",
+    "url": "https://claude.com/resources/articles/skills-over-mcp-tasks-and-more",
+    "date": "2026-11-24",
+    "notes": "Anthropic public beta announcement. Skills load on demand; Shopify, HubSpot, Atlassian examples. Tasks and Elicitation also GA."
+  },
+  {
+    "id": "postman-skills-over-mcp",
+    "type": "post",
+    "title": "Just shipped SKILLs over MCP at Postman",
+    "url": "https://x.com/Infoxicador/status/2131043431178809741",
+    "date": "2026-12-10",
+    "notes": "Ruben Casas. Dynamic loading, per-user personalization, available on App/CLI/Agent Mode."
+  },
+  {
+    "id": "arxiv-compassrag",
+    "type": "paper",
+    "title": "CompassRAG: Navigating Multi-Turn GraphRAG with Dynamic Evidence Memory and Retrieval",
+    "url": "https://arxiv.org/abs/2612.14996",
+    "date": "2026-12-09",
+    "notes": "Dynamic Evidence Graph of source-linked triples as working memory; query-aware relation graph. Outperforms multi-turn baselines on three multi-hop QA sets. Heat 4 paper; single primary source."
+  },
+  {
+    "id": "arxiv-searchevo",
+    "type": "paper",
+    "title": "Rethinking Search Agents Beyond Weights: Harness Evolution via Recursive Self-Improvement",
+    "url": "https://arxiv.org/abs/2612.15230",
+    "date": "2026-12-09",
+    "notes": "SearchEvo: locked evaluation layers vs evolvable execution layers (tools, evidence memory, loop control, planning). Gains on DRACO/ResearchRubrics/BrowseComp with frozen models; cost down up to 57%. Heat 4 paper."
+  },
+  {
+    "id": "arxiv-context-bookmarking",
+    "type": "paper",
+    "title": "Recoverable Context Compression for Long-Horizon LLM Agents",
+    "url": "https://arxiv.org/abs/2612.12493",
+    "date": "2026-12-08",
+    "notes": "Amazon. Context Bookmarking stores removed observations under deterministic pointers that load resolves. Leads irrecoverable baselines especially on ephemeral observations. Heat 4 paper."
+  },
+  {
+    "id": "x-skills-over-mcp-discussion",
+    "type": "post",
+    "title": "Skills over MCP as procedure docs",
+    "url": "https://x.com/nagix/status/2131208468539609215",
+    "date": "2026-12-11",
+    "notes": "Japanese-language note: MCP tools are manuals; Skills are procedure documents. Heat 3."
+  },
+  {
+    "id": "stripe-mcp-money",
+    "type": "post",
+    "title": "Stripe MCP now incorporates, provisions and manages treasury",
+    "url": "https://x.com/stripe/status/2131171524082049232",
+    "date": "2026-12-10",
+    "notes": "Inside Claude Duet: Atlas incorporation, Vercel/Supabase/Neon provisioning, Treasury. Heat 3 product."
+  }
+]

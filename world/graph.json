@@ -1,6 +1,6 @@
 {
   "nodes": [
-    {"id": "agent-harness", "label": "Agent harness", "heat": 5, "updated": "2026-12-10"},
+    {"id": "agent-harness", "label": "Agent harness", "heat": 5, "updated": "2026-12-11"},
     {"id": "memory-lifecycle", "label": "Memory lifecycle", "heat": 5, "updated": "2026-12-04"},
     {"id": "home", "label": "HoMe harness optimization", "heat": 5, "updated": "2026-11-28"},
     {"id": "task-memory", "label": "TASK Memory", "heat": 4, "updated": "2026-11-28"},
@@ -26,7 +26,8 @@
     {"id": "edgar", "label": "EDGAR graph-guided recovery", "heat": 4, "updated": "2026-12-07"},
     {"id": "interoperable-context", "label": "Interoperable context", "heat": 4, "updated": "2026-12-08"},
     {"id": "harness-unhobbling", "label": "Harness unhobbling", "heat": 5, "updated": "2026-12-09"},
-    {"id": "adk-graph-workflows", "label": "ADK graph workflows", "heat": 5, "updated": "2026-12-10"}
+    {"id": "adk-graph-workflows", "label": "ADK graph workflows", "heat": 5, "updated": "2026-12-10"},
+    {"id": "skills-over-mcp", "label": "Skills over MCP", "heat": 5, "updated": "2026-12-11"}
   ],
   "edges": [
     {"source": "home", "target": "memory-lifecycle", "source_id": "arxiv-2611.34624"},
@@ -86,6 +87,10 @@
     {"source": "adk-graph-workflows", "target": "graph-engineering", "source_id": "blog-adk-kotlin-20"},
     {"source": "adk-graph-workflows", "target": "agent-harness", "source_id": "blog-adk-kotlin-20"},
     {"source": "adk-graph-workflows", "target": "agent-harness", "source_id": "gh-adk-kotlin"},
-    {"source": "adk-graph-workflows", "target": "graph-engineering", "source_id": "docs-adk-graphs"}
+    {"source": "adk-graph-workflows", "target": "graph-engineering", "source_id": "docs-adk-graphs"},
+    {"source": "skills-over-mcp", "target": "agent-skills", "source_id": "anthropic-skills-over-mcp"},
+    {"source": "skills-over-mcp", "target": "agent-harness", "source_id": "anthropic-skills-over-mcp"},
+    {"source": "skills-over-mcp", "target": "agent-skills", "source_id": "postman-skills-over-mcp"},
+    {"source": "skills-over-mcp", "target": "agent-harness", "source_id": "postman-skills-over-mcp"}
   ]
 }
