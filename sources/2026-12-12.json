@@ -1,0 +1,42 @@
+[
+  {
+    "id": "arxiv-minimax-code",
+    "type": "paper",
+    "title": "MiniMax Code: Harness Engineering for Agent Efficiency",
+    "url": "https://arxiv.org/abs/2612.13801",
+    "date": "2026-12-08",
+    "notes": "Same M4 across 8 harnesses on 230 tasks: scores converge, token cost varies ~3x. Three efficiency layers (token, attention, leverage). Open source MIT. Heat 5."
+  },
+  {
+    "id": "gh-minimax-code",
+    "type": "repo",
+    "title": "MiniMax-AI/minimax-code",
+    "url": "https://github.com/MiniMax-AI/minimax-code",
+    "date": "2026-12-11",
+    "notes": "Open-source agentic coding harness with Bunny coordinator, skills, plugins, Mini Apps. Technical report linked. ~3.3k stars."
+  },
+  {
+    "id": "arxiv-activation-contexts",
+    "type": "paper",
+    "title": "Harness/Model Co-Design at the Architectural Level via Programmable Latent Context",
+    "url": "https://arxiv.org/abs/2612.15697",
+    "date": "2026-12-09",
+    "notes": "Activation Contexts: harness programs sub-models to inject embeddings/residuals/KV. 9-19x fewer tokens on retrieval QA; full trajectory visibility for multi-agent. Heat 4 paper."
+  },
+  {
+    "id": "arxiv-deterministic-graphrag",
+    "type": "paper",
+    "title": "From Monolithic Optimization to Deterministic Governance: The Main Driver and Trust Guarantee for Stably Exceeding Experts in Agentic GraphRAG",
+    "url": "https://arxiv.org/abs/2612.16401",
+    "date": "2026-12-10",
+    "notes": "Externalizing domain rules into notes.md lifts pilot accuracy to 100% deterministic on tax KG. Light/heavy tiers. Code: github.com/icejean/agentic-graphrag. Heat 4."
+  },
+  {
+    "id": "x-activation-contexts",
+    "type": "post",
+    "title": "Activation Contexts discussion",
+    "url": "https://x.com/StanXheX/status/2131563691435032955",
+    "date": "2026-12-12",
+    "notes": "Notes the paper and that text is a lossy interface between harness and model."
+  }
+]

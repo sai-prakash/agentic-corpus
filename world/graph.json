@@ -1,6 +1,6 @@
 {
   "nodes": [
-    {"id": "agent-harness", "label": "Agent harness", "heat": 5, "updated": "2026-12-11"},
+    {"id": "agent-harness", "label": "Agent harness", "heat": 5, "updated": "2026-12-12"},
     {"id": "memory-lifecycle", "label": "Memory lifecycle", "heat": 5, "updated": "2026-12-04"},
     {"id": "home", "label": "HoMe harness optimization", "heat": 5, "updated": "2026-11-28"},
     {"id": "task-memory", "label": "TASK Memory", "heat": 4, "updated": "2026-11-28"},
@@ -27,7 +27,8 @@
     {"id": "interoperable-context", "label": "Interoperable context", "heat": 4, "updated": "2026-12-08"},
     {"id": "harness-unhobbling", "label": "Harness unhobbling", "heat": 5, "updated": "2026-12-09"},
     {"id": "adk-graph-workflows", "label": "ADK graph workflows", "heat": 5, "updated": "2026-12-10"},
-    {"id": "skills-over-mcp", "label": "Skills over MCP", "heat": 5, "updated": "2026-12-11"}
+    {"id": "skills-over-mcp", "label": "Skills over MCP", "heat": 5, "updated": "2026-12-11"},
+    {"id": "minimax-code-harness", "label": "MiniMax Code harness efficiency", "heat": 5, "updated": "2026-12-12"}
   ],
   "edges": [
     {"source": "home", "target": "memory-lifecycle", "source_id": "arxiv-2611.34624"},
@@ -91,6 +92,8 @@
     {"source": "skills-over-mcp", "target": "agent-skills", "source_id": "anthropic-skills-over-mcp"},
     {"source": "skills-over-mcp", "target": "agent-harness", "source_id": "anthropic-skills-over-mcp"},
     {"source": "skills-over-mcp", "target": "agent-skills", "source_id": "postman-skills-over-mcp"},
-    {"source": "skills-over-mcp", "target": "agent-harness", "source_id": "postman-skills-over-mcp"}
+    {"source": "skills-over-mcp", "target": "agent-harness", "source_id": "postman-skills-over-mcp"},
+    {"source": "minimax-code-harness", "target": "agent-harness", "source_id": "arxiv-minimax-code"},
+    {"source": "minimax-code-harness", "target": "agent-harness", "source_id": "gh-minimax-code"}
   ]
 }
