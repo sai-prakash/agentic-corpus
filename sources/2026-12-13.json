@@ -1,0 +1,58 @@
+[
+  {
+    "id": "arxiv-compassrag",
+    "type": "paper",
+    "title": "CompassRAG: Navigating Multi-Turn GraphRAG with Dynamic Evidence Memory and Retrieval",
+    "url": "https://arxiv.org/abs/2612.14996",
+    "date": "2026-12-09",
+    "notes": "DEG as source-linked triple working memory + query-aware relation graph. Leads baselines on MuSiQue/2Wiki/HotpotQA. Heat 5 with repo."
+  },
+  {
+    "id": "gh-compassrag",
+    "type": "repo",
+    "title": "YucanGuo/CompassRAG",
+    "url": "https://github.com/YucanGuo/CompassRAG",
+    "date": "2026-12-10",
+    "notes": "Code for the paper: agent.py, evidence_graph.py, relation_graph.py, reasoner.py. Memory folding and DEG updates."
+  },
+  {
+    "id": "gh-semi-design",
+    "type": "repo",
+    "title": "DouyinFE/semi-design",
+    "url": "https://github.com/DouyinFE/semi-design",
+    "date": "2026-12-11",
+    "notes": "Enterprise React UI library with official @douyinfe/semi-mcp and Skills pack for AI agents. MIT."
+  },
+  {
+    "id": "docs-semi-mcp",
+    "type": "docs",
+    "title": "Semi Design MCP / Skills",
+    "url": "https://semi.design/en-US/start/mcp-skills",
+    "date": "2026-12-11",
+    "notes": "MCP tools: get_semi_document, get_component_file_list, get_file_code, get_function_code. Skills encode workflows and practices."
+  },
+  {
+    "id": "arxiv-romem-role",
+    "type": "paper",
+    "title": "RoMem: Role-Owned Memory with Collaboration Traces for Multi-Agent Systems",
+    "url": "https://arxiv.org/abs/2612.17124",
+    "date": "2026-12-10",
+    "notes": "Owner-specific raw pools + SegmentGraph + private/pairwise/subteam insights. Best on MARBLE/G-Memory. Paper-only signal, heat 4."
+  },
+  {
+    "id": "x-semi-design",
+    "type": "post",
+    "title": "Semi Design MCP + Skills discussion",
+    "url": "https://x.com/awe0_io/status/2131376173087416731",
+    "date": "2026-12-11",
+    "notes": "ByteDance opens Douyin design system with MCP and Skills for AI coding agents. Multiple follow-ups."
+  },
+  {
+    "id": "x-mcp-intent",
+    "type": "post",
+    "title": "Intent or context as MCP tool arguments",
+    "url": "https://x.com/sh_reya/status/2131916008445407274",
+    "date": "2026-12-13",
+    "notes": "Agents should communicate intent to the MCP server so the system can plan. Single-thread signal."
+  }
+]

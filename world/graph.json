@@ -1,14 +1,14 @@
 {
   "nodes": [
-    {"id": "agent-harness", "label": "Agent harness", "heat": 5, "updated": "2026-12-12"},
+    {"id": "agent-harness", "label": "Agent harness", "heat": 5, "updated": "2026-12-13"},
     {"id": "memory-lifecycle", "label": "Memory lifecycle", "heat": 5, "updated": "2026-12-04"},
     {"id": "home", "label": "HoMe harness optimization", "heat": 5, "updated": "2026-11-28"},
     {"id": "task-memory", "label": "TASK Memory", "heat": 4, "updated": "2026-11-28"},
     {"id": "pax-pluggable-harness", "label": "Pax pluggable harness", "heat": 4, "updated": "2026-11-28"},
     {"id": "neptune-graph-sessions", "label": "Neptune Graph Sessions", "heat": 4, "updated": "2026-11-29"},
     {"id": "hyperharness", "label": "HyperHarness", "heat": 4, "updated": "2026-11-29"},
-    {"id": "context-graph", "label": "Context graph", "heat": 4, "updated": "2026-12-07"},
-    {"id": "graph-engineering", "label": "Graph engineering", "heat": 5, "updated": "2026-12-10"},
+    {"id": "context-graph", "label": "Context graph", "heat": 4, "updated": "2026-12-13"},
+    {"id": "graph-engineering", "label": "Graph engineering", "heat": 5, "updated": "2026-12-13"},
     {"id": "model-driven-context", "label": "Model-driven context", "heat": 4, "updated": "2026-12-03"},
     {"id": "code-mode-mcp", "label": "Code-mode MCP", "heat": 4, "updated": "2026-12-08"},
     {"id": "mcp-search-gateway", "label": "MCP search gateway", "heat": 4, "updated": "2026-12-01"},
@@ -27,8 +27,11 @@
     {"id": "interoperable-context", "label": "Interoperable context", "heat": 4, "updated": "2026-12-08"},
     {"id": "harness-unhobbling", "label": "Harness unhobbling", "heat": 5, "updated": "2026-12-09"},
     {"id": "adk-graph-workflows", "label": "ADK graph workflows", "heat": 5, "updated": "2026-12-10"},
-    {"id": "skills-over-mcp", "label": "Skills over MCP", "heat": 5, "updated": "2026-12-11"},
-    {"id": "minimax-code-harness", "label": "MiniMax Code harness efficiency", "heat": 5, "updated": "2026-12-12"}
+    {"id": "skills-over-mcp", "label": "Skills over MCP", "heat": 5, "updated": "2026-12-13"},
+    {"id": "minimax-code-harness", "label": "MiniMax Code harness efficiency", "heat": 5, "updated": "2026-12-12"},
+    {"id": "compass-rag", "label": "CompassRAG Dynamic Evidence Graph", "heat": 5, "updated": "2026-12-13"},
+    {"id": "semi-design-skills", "label": "Semi Design MCP + Skills", "heat": 5, "updated": "2026-12-13"},
+    {"id": "agent-skills", "label": "Agent skills", "heat": 4, "updated": "2026-12-13"}
   ],
   "edges": [
     {"source": "home", "target": "memory-lifecycle", "source_id": "arxiv-2611.34624"},
@@ -94,6 +97,16 @@
     {"source": "skills-over-mcp", "target": "agent-skills", "source_id": "postman-skills-over-mcp"},
     {"source": "skills-over-mcp", "target": "agent-harness", "source_id": "postman-skills-over-mcp"},
     {"source": "minimax-code-harness", "target": "agent-harness", "source_id": "arxiv-minimax-code"},
-    {"source": "minimax-code-harness", "target": "agent-harness", "source_id": "gh-minimax-code"}
+    {"source": "minimax-code-harness", "target": "agent-harness", "source_id": "gh-minimax-code"},
+    {"source": "compass-rag", "target": "context-graph", "source_id": "arxiv-compassrag"},
+    {"source": "compass-rag", "target": "graph-engineering", "source_id": "arxiv-compassrag"},
+    {"source": "compass-rag", "target": "agent-harness", "source_id": "arxiv-compassrag"},
+    {"source": "compass-rag", "target": "context-graph", "source_id": "gh-compassrag"},
+    {"source": "compass-rag", "target": "graph-engineering", "source_id": "gh-compassrag"},
+    {"source": "semi-design-skills", "target": "skills-over-mcp", "source_id": "gh-semi-design"},
+    {"source": "semi-design-skills", "target": "agent-skills", "source_id": "gh-semi-design"},
+    {"source": "semi-design-skills", "target": "agent-harness", "source_id": "docs-semi-mcp"},
+    {"source": "semi-design-skills", "target": "skills-over-mcp", "source_id": "docs-semi-mcp"},
+    {"source": "semi-design-skills", "target": "agent-skills", "source_id": "x-semi-design"}
   ]
 }
