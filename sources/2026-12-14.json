@@ -1,0 +1,66 @@
+[
+  {
+    "id": "arxiv-activation-contexts",
+    "type": "paper",
+    "title": "Harness/Model Co-Design at the Architectural Level via Programmable Latent Context",
+    "url": "https://arxiv.org/abs/2612.15697",
+    "date": "2026-12-09",
+    "notes": "Activation Contexts: sub-models write latent values (embeddings, residuals, KV) into a frozen LLM. 9-19x fewer tokens on retrieval QA, 10x on LongHealth. Heat 5 with X traction."
+  },
+  {
+    "id": "x-activation-contexts",
+    "type": "post",
+    "title": "Activation Contexts MIT CSAIL discussion",
+    "url": "https://x.com/omarsar0/status/2132199382548394262",
+    "date": "2026-12-13",
+    "notes": "elvis and others bookmark the paper; multiple threads highlight token savings and second channel for harness."
+  },
+  {
+    "id": "arxiv-searchevo",
+    "type": "paper",
+    "title": "Rethinking Search Agents Beyond Weights: Harness Evolution via Recursive Self-Improvement",
+    "url": "https://arxiv.org/abs/2612.15230",
+    "date": "2026-12-09",
+    "notes": "SearchEvo evolves four execution layers under locked evaluation. Up to +10.1 points, 6.9x fewer tool calls, zero-shot transfer. Heat 4."
+  },
+  {
+    "id": "site-searchevo",
+    "type": "site",
+    "title": "SearchEvo project site",
+    "url": "https://searchevo-ai.github.io/",
+    "date": "2026-12-09",
+    "notes": "Architecture diagrams, layer decomposition, evolution ledger description. No public code yet."
+  },
+  {
+    "id": "x-searchevo",
+    "type": "post",
+    "title": "SearchEvo HuggingPapers note",
+    "url": "https://x.com/HuggingPapers/status/2132087740640444484",
+    "date": "2026-12-13",
+    "notes": "DailyPapers highlights frozen-weight harness evolution."
+  },
+  {
+    "id": "arxiv-post-graph-rag-living",
+    "type": "paper",
+    "title": "Living, Governed Agent Memory in PostgreSQL (post-graph-rag)",
+    "url": "https://arxiv.org/abs/2612.14093",
+    "date": "2026-12-08",
+    "notes": "Continuous-time Signals, Concept overlays, UPDATE-only tombstoning. 97.44% on LongMemEval knowledge-update. Heat 5 with shipping repo."
+  },
+  {
+    "id": "gh-post-graph-rag",
+    "type": "repo",
+    "title": "crajah/post-graph-rag",
+    "url": "https://github.com/crajah/post-graph-rag",
+    "date": "2026-12-10",
+    "notes": "Postgres-native bi-temporal Graph RAG + MCP memory server. Continuous-time Signals and governed lifecycle. Apache 2.0."
+  },
+  {
+    "id": "arxiv-graphgit",
+    "type": "paper",
+    "title": "GraphGit: A Robotic Manipulation System with Scene-Graph Memory and Checkable World Modeling",
+    "url": "https://arxiv.org/abs/2612.13192",
+    "date": "2026-12-08",
+    "notes": "Versioned 4D scene graph with typed author-tagged commits. Robotics-specific signal, heat 4."
+  }
+]
