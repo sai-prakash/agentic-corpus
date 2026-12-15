@@ -1,0 +1,42 @@
+[
+  {
+    "id": "arxiv-harnesskg",
+    "type": "paper",
+    "title": "HarnessKG: Evolving Hypergraph Memory for LLM Context Engineering",
+    "url": "https://arxiv.org/abs/2612.19018",
+    "date": "2026-12-11",
+    "notes": "Evolves external knowledge hypergraph via validation-driven search. Highest average among retrieval and harness-optimization methods; transfers across frozen models. Heat 4."
+  },
+  {
+    "id": "x-harnesskg",
+    "type": "post",
+    "title": "HarnessKG external memory evolution note",
+    "url": "https://x.com/asteris_ai/status/2132617046110384269",
+    "date": "2026-12-14",
+    "notes": "Highlights improving frozen models by evolving what they remember rather than retraining weights."
+  },
+  {
+    "id": "arxiv-harnessweaver",
+    "type": "paper",
+    "title": "HarnessWeaver: Continual Self-Improvement through Task-Conditioned Harness Composition and Model Routing",
+    "url": "https://arxiv.org/abs/2612.16328",
+    "date": "2026-12-10",
+    "notes": "Two-timescale routing + composition from a Living Pool. First-encounter success 31.5% → 56.8%. Heat 4."
+  },
+  {
+    "id": "x-harnessweaver",
+    "type": "post",
+    "title": "HarnessWeaver self-improvement summary",
+    "url": "https://x.com/kotaro_ai_eva/status/2132532066856366137",
+    "date": "2026-12-14",
+    "notes": "Notes the first-encounter lift and the separation of model vs harness revisions."
+  },
+  {
+    "id": "gh-microsoft-graphrag-maint",
+    "type": "repo",
+    "title": "microsoft/graphrag maintenance notice",
+    "url": "https://github.com/microsoft/graphrag",
+    "date": "2026-12-14",
+    "notes": "Repository now in maintenance mode: no new features or PRs; bug and CVE fixes only. Signal that the original GraphRAG pipeline has been superseded by agentic and evolving-memory variants."
+  }
+]
