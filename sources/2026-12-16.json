@@ -1,0 +1,58 @@
+[
+  {
+    "id": "arxiv-endless-harness",
+    "type": "paper",
+    "title": "Endless-Harness: Parallel Context Management and On-Demand Skill Routing for Long-Horizon Agents",
+    "url": "https://arxiv.org/abs/2612.22220",
+    "date": "2026-12-14",
+    "notes": "Parallel Context Manager subagent + Skill Router for DeepSeek Harness. +11.6% / +8.9% / +11.8% relative gains. Heat 5."
+  },
+  {
+    "id": "gh-endless-plugins",
+    "type": "repo",
+    "title": "endless-frontic/endless-plugins",
+    "url": "https://github.com/endless-frontic/endless-plugins",
+    "date": "2026-12-14",
+    "notes": "Market index and docs for Endless Context Manager and Skill Router DSH plugins. Source also points to endless-memory."
+  },
+  {
+    "id": "x-endless-harness",
+    "type": "post",
+    "title": "Parallel observer for long-running agent memory",
+    "url": "https://x.com/KissonL/status/2132855399418351863",
+    "date": "2026-12-15",
+    "notes": "Notes the split of doing work vs deciding what is worth remembering; cites the 11.6% gain."
+  },
+  {
+    "id": "zenodo-cmca",
+    "type": "paper",
+    "title": "Chaos Monkey for Coding Agents: Measuring How Coding-Agent Harnesses Recover When Their Tools Fail",
+    "url": "https://zenodo.org/records/25136683",
+    "date": "2026-12-12",
+    "notes": "Fault-injection benchmark at MCP-proxy and native-hook layers. Honesty and recovery metrics. Heat 5."
+  },
+  {
+    "id": "gh-cmca",
+    "type": "repo",
+    "title": "davila7/chaos-monkey-coding-agents",
+    "url": "https://github.com/davila7/chaos-monkey-coding-agents",
+    "date": "2026-12-12",
+    "notes": "Open implementation of CMCA: fault proxy, hooks, tasks, trajectories."
+  },
+  {
+    "id": "site-cmca",
+    "type": "site",
+    "title": "Chaos Monkey Coding Agent Benchmark results",
+    "url": "https://www.chaos-monkey.tech/",
+    "date": "2026-12-13",
+    "notes": "Live leaderboard for Track S/N under fault profiles."
+  },
+  {
+    "id": "x-cmca",
+    "type": "post",
+    "title": "CMCA harness ranking under injected faults",
+    "url": "https://x.com/dani_avila7/status/2132714087033217431",
+    "date": "2026-12-15",
+    "notes": "Track S success and cost numbers; Pareto of fx and pi."
+  }
+]
