@@ -1,0 +1,58 @@
+[
+  {
+    "id": "blog-unity-ontology",
+    "type": "blog",
+    "title": "Introducing Unity Ontology: the open, governed context layer for enterprise AI",
+    "url": "https://www.databricks.com/blog/introducing-unity-ontology-open-governed-context-layer-enterprise-ai",
+    "date": "2026-12-16",
+    "notes": "Announcement of Unity Ontology as open governed context layer inside Unity Catalog with MCP read/write for any agent. Heat 5."
+  },
+  {
+    "id": "gh-unity-ontology",
+    "type": "repo",
+    "title": "unitycatalog ontology branch",
+    "url": "https://github.com/unitycatalog/unitycatalog/tree/ontology",
+    "date": "2026-12-16",
+    "notes": "OSS implementation: MCP endpoint, Pages/Snippets/Domains, RDF/OWL, knowledge demo."
+  },
+  {
+    "id": "x-unity-ontology",
+    "type": "post",
+    "title": "Zaharia on open-sourcing Unity Ontology",
+    "url": "https://x.com/matei_zaharia/status/2133233213883728050",
+    "date": "2026-12-16",
+    "notes": "Context layers must be open and governed with the source data."
+  },
+  {
+    "id": "docs-unity-ontology-mcp",
+    "type": "docs",
+    "title": "Unity Ontology MCP tools",
+    "url": "https://learn.microsoft.com/en-us/azure/databricks/agents/mcp-tools/unity-ontology",
+    "date": "2026-12-16",
+    "notes": "Tool list: ontology_search, ontology_get_asset_info, ontology_create_page, ontology_submit_feedback."
+  },
+  {
+    "id": "blog-gemini-chrome-skills",
+    "type": "blog",
+    "title": "Get more done in Chrome with 3 updates to skills",
+    "url": "https://blog.google/products-and-platforms/products/chrome/gemini-chrome-skills-update/",
+    "date": "2026-12-10",
+    "notes": "Reference files, chat-built skills, automatic application. Heat 4."
+  },
+  {
+    "id": "chrome-dev-skills",
+    "type": "docs",
+    "title": "Build and import agent skills in Gemini in Chrome",
+    "url": "https://developer.chrome.com/blog/skills-in-gemini-in-chrome",
+    "date": "2026-11-17",
+    "notes": "SKILL.md format, progressive disclosure, import/export, limits."
+  },
+  {
+    "id": "x-gemini-skills",
+    "type": "post",
+    "title": "Gemini in Chrome supports agent skills",
+    "url": "https://x.com/ChromiumDev/status/2133260469062238333",
+    "date": "2026-12-16",
+    "notes": "Package multi-step workflow in SKILL.md with reference files."
+  }
+]
