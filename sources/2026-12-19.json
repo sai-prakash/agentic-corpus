@@ -1,0 +1,26 @@
+[
+  {
+    "id": "arxiv-evograph",
+    "type": "paper",
+    "title": "History-Aware and Scope-Constrained Skill Evolution for Coding Agents",
+    "url": "https://arxiv.org/abs/2612.28888",
+    "date": "2026-12-17",
+    "notes": "EvoGraph with Evolution History Graph and repository-scope constraints; relative gains on SWE-bench Verified and Pro. Heat 4."
+  },
+  {
+    "id": "gh-evograph",
+    "type": "repo",
+    "title": "EvoGraph code and data",
+    "url": "https://github.com/xuanZH424/EvoGraph",
+    "date": "2026-12-17",
+    "notes": "Implementation on Claude Code + Harbor; all code and data available."
+  },
+  {
+    "id": "x-evograph-summary",
+    "type": "post",
+    "title": "AI paper summary including EvoGraph",
+    "url": "https://x.com/LenardReads/status/2133909393955553410",
+    "date": "2026-12-18",
+    "notes": "Notes average 6.90–14.04 % resolution-rate improvement for coding agents under multi-repository conditions."
+  }
+]
