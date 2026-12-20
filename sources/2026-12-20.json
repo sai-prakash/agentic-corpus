@@ -1,0 +1,50 @@
+[
+  {
+    "id": "arxiv-penro",
+    "type": "paper",
+    "title": "Penro Loop: The Endless Ascent Inside a Finite Context Window",
+    "url": "https://arxiv.org/abs/2612.27532",
+    "date": "2026-12-16",
+    "notes": "Training-free context self-management; model decides organization, retention and recall via multi-level summary directory. Large cost reductions with accuracy gains at 128K–1M. Heat 4."
+  },
+  {
+    "id": "gh-penro",
+    "type": "repo",
+    "title": "Penro Loop code and frozen paper release",
+    "url": "https://github.com/muzhi-xie/penro-loop",
+    "date": "2026-12-16",
+    "notes": "Public implementation of the context-organization controller; tags include v1.0-paper."
+  },
+  {
+    "id": "arxiv-acumen",
+    "type": "paper",
+    "title": "acumen: optimizing package-specific agentic skills",
+    "url": "https://arxiv.org/abs/2612.27552",
+    "date": "2026-12-16",
+    "notes": "Iterative quantitative optimization of package-specific skills; large lifts in held-out success and loading rates that transfer across models. Heat 4."
+  },
+  {
+    "id": "gh-acumen",
+    "type": "repo",
+    "title": "acumen source repository",
+    "url": "https://github.com/scverse/acumen",
+    "date": "2026-12-16",
+    "notes": "Open-source implementation for building, evaluating and distributing optimized agent skills."
+  },
+  {
+    "id": "pypi-acumen",
+    "type": "package",
+    "title": "acumen on PyPI",
+    "url": "https://pypi.org/project/acumen/",
+    "date": "2026-12-18",
+    "notes": "Installable Python package that implements the skill optimization loop."
+  },
+  {
+    "id": "x-penro-announce",
+    "type": "post",
+    "title": "arXiv announcement of Penro Loop",
+    "url": "https://x.com/gastronomy/status/2133802113666834613",
+    "date": "2026-12-18",
+    "notes": "Notes the cost reductions and accuracy gains on data-analysis and software-engineering tasks."
+  }
+]
