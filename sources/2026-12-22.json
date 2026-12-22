@@ -1,0 +1,34 @@
+[
+  {
+    "id": "techcrunch-pi-roam",
+    "type": "article",
+    "title": "Earendil releases Pi Roam, an open source agentic operating system",
+    "url": "https://techcrunch.com/2026/12/21/earendil-releases-pi-roam-an-open-source-agentic-operating-system/",
+    "date": "2026-12-21",
+    "notes": "Heat 5. Independent coverage of Pi Roam alpha + $25 M seed. Multiplayer shared agents on Pi Durable."
+  },
+  {
+    "id": "earendil-pi-roam",
+    "type": "post",
+    "title": "Pi Goes Roaming",
+    "url": "https://earendil.com/posts/pi-roam",
+    "date": "2026-12-22",
+    "notes": "Official product post. Agent OS built on Durable + Chord; plugins including the coding app itself."
+  },
+  {
+    "id": "earendil-announce",
+    "type": "post",
+    "title": "Announcing Pi Roam & Our Seed Round",
+    "url": "https://earendil.com/posts/announcing-roam-and-seed/",
+    "date": "2026-12-22",
+    "notes": "Company announcement. Open-source, self-hosted, multiplayer. Optional Radius."
+  },
+  {
+    "id": "gh-pi",
+    "type": "repo",
+    "title": "earendil-works/pi",
+    "url": "https://github.com/earendil-works/pi",
+    "date": "2026-12-21",
+    "notes": "MIT source. Pi family including Roam. High star count; used by multiple companies."
+  }
+]
