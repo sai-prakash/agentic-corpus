@@ -1,0 +1,42 @@
+[
+  {
+    "id": "arxiv-ras",
+    "type": "paper",
+    "title": "Recursive Autonomous Science through Self-Improving Agent Harnessing",
+    "url": "https://arxiv.org/abs/2612.33746",
+    "date": "2026-12-20",
+    "notes": "Heat 5. RAS: frozen model, discovery/learning gates, confirmed edits only. Luna 19→67%, Sonnet 19→86% on ASB; ~1/30 frontier cost."
+  },
+  {
+    "id": "site-ras",
+    "type": "site",
+    "title": "Recursive Autonomous Science project site",
+    "url": "https://ras.open-ssi.org/",
+    "date": "2026-12-20",
+    "notes": "Code, evolved harnesses, and Autonomous Science Bench. Independent of the paper PDF."
+  },
+  {
+    "id": "arxiv-ring-nav",
+    "type": "paper",
+    "title": "A Recursive Self-Improving Harness for Training-Free Generalist Navigation",
+    "url": "https://arxiv.org/abs/2612.34244",
+    "date": "2026-12-21",
+    "notes": "Heat 4. RING-Nav: CNS + RSI experience graph. MCP tool skills. Gains on VLN-CE, ObjectNav, GOAT, OmniNavBench."
+  },
+  {
+    "id": "arxiv-embodied-anatomy",
+    "type": "paper",
+    "title": "Where Thought Meets the World: Anatomy of Embodied Agent Harnesses",
+    "url": "https://arxiv.org/abs/2612.33998",
+    "date": "2026-12-21",
+    "notes": "Heat 4. Survey. Embodied harness as first-class object. Grounding / continuity / experience gaps."
+  },
+  {
+    "id": "arxiv-transferability",
+    "type": "paper",
+    "title": "Harness Transferability in LLM Agents: What Transfers, Across What, and How Should We Measure It?",
+    "url": "https://arxiv.org/abs/2612.33451",
+    "date": "2026-12-20",
+    "notes": "Heat 4. Survey of 22 comparisons. Complete harness moves 3.4–10.1 pp. Proposes FT-Eval."
+  }
+]
