@@ -1,0 +1,58 @@
+[
+  {
+    "id": "arxiv-rhe",
+    "type": "paper",
+    "title": "From Failures to Evolution: Behavioral Rubrics for Self-Evolving Agent Harnesses",
+    "url": "https://arxiv.org/abs/2612.33053",
+    "date": "2026-12-20",
+    "notes": "Heat 5. RHE: behavioral rubrics as implementation-agnostic interface + hierarchical experience memory. Outperforms prior harness evolution on SWE-bench Verified and AppWorld; rubrics transfer."
+  },
+  {
+    "id": "x-dair-rhe",
+    "type": "post",
+    "title": "DAIR.AI on rubric-guided harness evolution",
+    "url": "https://x.com/dair_ai/status/2135390206685831473",
+    "date": "2026-12-22",
+    "notes": "High-bookmark thread summarizing the four-step loop, results, and cross-environment transfer."
+  },
+  {
+    "id": "arxiv-taggraph-v2",
+    "type": "paper",
+    "title": "TAGGRAPH v2: Hierarchical 5W Filtering for Auditable Agent Memory Retrieval",
+    "url": "https://arxiv.org/abs/2612.36145",
+    "date": "2026-12-22",
+    "notes": "Heat 4. Explicit admission/ranking/packing over hierarchical 5W tags. 84.62% QA vs BM25/dense/hybrid baselines on LongMemEval-S subset."
+  },
+  {
+    "id": "arxiv-taggraph-v1",
+    "type": "paper",
+    "title": "TAGGRAPH: Tag-Augmented Graphs for Graph Retrieval of Agent Persistent Histories",
+    "url": "https://arxiv.org/abs/2609.38353",
+    "date": "2026-09-29",
+    "notes": "Prior work establishing the 5W tag-augmented graph evaluation framework."
+  },
+  {
+    "id": "arxiv-gubrag",
+    "type": "paper",
+    "title": "GubRAG: Graph-Unified Bridge for Retrieval-Augmented Generation in Process Industry Settings",
+    "url": "https://arxiv.org/abs/2612.36676",
+    "date": "2026-12-22",
+    "notes": "Heat 4. Domain KG as source + filter; hierarchical hybrid +23.4 pp; 91.7% on GuBench."
+  },
+  {
+    "id": "arxiv-hat-rag",
+    "type": "paper",
+    "title": "HAT-RAG: A Hierarchical Agentic Retrieval-Augmented Generation Framework for Reliable Industrial Knowledge Question Answering",
+    "url": "https://arxiv.org/abs/2612.37492",
+    "date": "2026-12-22",
+    "notes": "Signal heat 3. Four specialized agents, coarse-to-fine, iterative cross-document evidence."
+  },
+  {
+    "id": "arxiv-treeharness",
+    "type": "paper",
+    "title": "TreeHarness: Verified Task-Decomposed Search Trees for Experience Retrieval and a Causal Data Engine toward Recursive Self-Improvement",
+    "url": "https://arxiv.org/abs/2612.34417",
+    "date": "2026-12-21",
+    "notes": "Signal heat 3. Task/Subtask/Manipulation/Step trees; experience + causal data engine for WAM RSI."
+  }
+]
