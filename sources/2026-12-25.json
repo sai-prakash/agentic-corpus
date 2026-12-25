@@ -1,1 +1,82 @@
-PLACEHOLDER
+[
+  {
+    "id": "arxiv-smash",
+    "type": "paper",
+    "title": "SMASH: Structured Memory from Agent Session Hypergraphs",
+    "url": "https://arxiv.org/abs/2612.38062",
+    "date": "2026-12-22",
+    "notes": "Heat 5. Zero-embedding hyperedges over raw logs for recovery across compaction and write authorization. +12.56 pp F1 on Repo-Compacted-SWE. Lean 4 guarantees."
+  },
+  {
+    "id": "gh-smash",
+    "type": "repo",
+    "title": "buildsense-ai/SMASH",
+    "url": "https://github.com/buildsense-ai/SMASH",
+    "date": "2026-12-22",
+    "notes": "Code, proofs, and artifacts for SMASH. Lean 4 formalization of dependency and recovery guarantees."
+  },
+  {
+    "id": "arxiv-beliefgraph",
+    "type": "paper",
+    "title": "BeliefGraph: Query-Independent Conflict Detection and Resolution for Long-Term Agent Memory",
+    "url": "https://arxiv.org/abs/2612.36217",
+    "date": "2026-12-22",
+    "notes": "Heat 4. Write-time cross-topic conflict detection under team contract. 30/30 detection, 27/30 repair, 26/30 clean serving on planted benchmark."
+  },
+  {
+    "id": "arxiv-rmmmchm",
+    "type": "paper",
+    "title": "Causal Hypergraph Memory for Self-Evolving Multimodal Multilingual Agentic RAG",
+    "url": "https://arxiv.org/abs/2612.39079",
+    "date": "2026-12-23",
+    "notes": "Heat 4. Evolving causal hyperedges with evidence requirements; weak links drive iterative retrieval."
+  },
+  {
+    "id": "arxiv-highwayrag",
+    "type": "paper",
+    "title": "HighwayRAG: Compiling Entity-Mediated Walks into a Passage Graph for Millisecond Multi-Hop Retrieval",
+    "url": "https://arxiv.org/abs/2612.36907",
+    "date": "2026-12-22",
+    "notes": "Heat 4. Offline compilation of entity PPR into passage highways. 13.3x propagation speedup, leading multi-hop quality."
+  },
+  {
+    "id": "arxiv-pocketgraph",
+    "type": "paper",
+    "title": "PocketGraph: Just-in-Time Knowledge Graphs for Efficient RAG",
+    "url": "https://arxiv.org/abs/2612.31845",
+    "date": "2026-12-19",
+    "notes": "Heat 4. Demand-driven lean GraphRAG. ≥71% fewer relations, up to 23% fewer tokens vs standard RAG."
+  },
+  {
+    "id": "gh-pocketgraph",
+    "type": "repo",
+    "title": "senemashak/pocketgraph",
+    "url": "https://github.com/senemashak/pocketgraph",
+    "date": "2026-12-19",
+    "notes": "Experimental code for PocketGraph just-in-time graph construction."
+  },
+  {
+    "id": "arxiv-rhe",
+    "type": "paper",
+    "title": "From Failures to Evolution: Behavioral Rubrics for Self-Evolving Agent Harnesses",
+    "url": "https://arxiv.org/abs/2612.33053",
+    "date": "2026-12-20",
+    "notes": "Backfilled from 2026-12-24. Heat 5."
+  },
+  {
+    "id": "arxiv-taggraph-v2",
+    "type": "paper",
+    "title": "TAGGRAPH v2: Hierarchical 5W Filtering for Auditable Agent Memory Retrieval",
+    "url": "https://arxiv.org/abs/2612.36145",
+    "date": "2026-12-22",
+    "notes": "Backfilled from 2026-12-24. Heat 4."
+  },
+  {
+    "id": "arxiv-gubrag",
+    "type": "paper",
+    "title": "GubRAG: Graph-Unified Bridge for Retrieval-Augmented Generation in Process Industry Settings",
+    "url": "https://arxiv.org/abs/2612.36676",
+    "date": "2026-12-22",
+    "notes": "Backfilled from 2026-12-24. Heat 4."
+  }
+]
