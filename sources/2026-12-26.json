@@ -1,0 +1,50 @@
+[
+  {
+    "id": "arxiv-rsi-galaxy",
+    "type": "paper",
+    "title": "RSI-Galaxy: Evolve, Scale and Internalize Harness for General Agents",
+    "url": "https://arxiv.org/abs/2612.41368",
+    "date": "2026-12-24",
+    "notes": "Heat 5. Per-task evolution of five harness modules, scale across 1k+ MCP / 10k tasks, internalize via SFT. Gains on AutomationBench, MCPMark, SkillsBench; internalization beats Static Pass@4."
+  },
+  {
+    "id": "arxiv-rsibench",
+    "type": "paper",
+    "title": "RSIBench: Can AI Agents Improve Their Own Harnesses?",
+    "url": "https://arxiv.org/abs/2612.41450",
+    "date": "2026-12-24",
+    "notes": "Heat 5. Held-out RSI lift for self-edited Pi harness. Mean +3.75 pp across 7 models; Opus 5 +8.33 pp; GPT-5.5 shows held-out regression."
+  },
+  {
+    "id": "site-rsigym",
+    "type": "site",
+    "title": "RSIBench / rsigym.org",
+    "url": "https://rsigym.org/",
+    "date": "2026-12-24",
+    "notes": "Project page for RSIBench with protocol, results, and quickstart."
+  },
+  {
+    "id": "gh-rsibench",
+    "type": "repo",
+    "title": "AgentExams/RSIBench",
+    "url": "https://github.com/AgentExams/RSIBench",
+    "date": "2026-12-24",
+    "notes": "Code and data for RSIBench harness self-improvement benchmark."
+  },
+  {
+    "id": "arxiv-cross-carrier",
+    "type": "paper",
+    "title": "Cross-Carrier Composition Attacks: A Novel Attack Surface in Pluggable LLM Agent Harnesses",
+    "url": "https://arxiv.org/abs/2612.41397",
+    "date": "2026-12-24",
+    "notes": "Heat 4. CrossCraft: skills/memory/MCP components pass individual checks but compose to violate. 50.8% ASR, 100% detector evasion on pairs, −2.8% utility."
+  },
+  {
+    "id": "x-rsibench-discussion",
+    "type": "post",
+    "title": "RSIBench self-improvement discussion",
+    "url": "https://x.com/rS_alonewolf/status/2136643157185990714",
+    "date": "2026-12-26",
+    "notes": "Summary of RSIBench results highlighting low correlation between base performance and self-improvement lift."
+  }
+]
