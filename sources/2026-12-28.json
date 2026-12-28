@@ -1,0 +1,26 @@
+[
+  {
+    "id": "arxiv-dual-index",
+    "type": "paper",
+    "title": "GraphRAG Without a Graph Database: Dual-Index Triplet Retrieval on a Standard Search Engine",
+    "url": "https://arxiv.org/abs/2612.40121",
+    "date": "2026-12-24",
+    "notes": "Heat 4. Separate second index of (S,R,O) triplets in existing search engine; +9.1pp recall@10, inlining hurts. LG Uplus offline study."
+  },
+  {
+    "id": "x-dual-index",
+    "type": "post",
+    "title": "Sumit on dual-index GraphRAG",
+    "url": "https://x.com/_reachsumit/status/2136347947722031470",
+    "date": "2026-12-25",
+    "notes": "Highlight of dual-index triplet design without graph store."
+  },
+  {
+    "id": "web-dual-index-cn",
+    "type": "post",
+    "title": "SegmentFault summary of dual-index",
+    "url": "https://segmentfault.com/a/1190000048487706",
+    "date": "2026-12-27",
+    "notes": "Chinese-language walkthrough of the delivery-form finding."
+  }
+]
