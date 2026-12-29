@@ -1,0 +1,34 @@
+[
+  {
+    "id": "gh-alma",
+    "type": "repo",
+    "title": "yetone/alma — multi-platform agent harness",
+    "url": "https://github.com/yetone/alma",
+    "date": "2026-12-24",
+    "notes": "MIT. ~7.7k stars in days. Native desktop + mobile, skills, MCP, legion multi-agent, phone approval."
+  },
+  {
+    "id": "x-alma-trending",
+    "type": "post",
+    "title": "Alma trending on GitHub",
+    "url": "https://x.com/its_automated/status/2137731357438570994",
+    "date": "2026-12-29",
+    "notes": "Open-source agent harness with high star velocity."
+  },
+  {
+    "id": "x-alma-legion",
+    "type": "post",
+    "title": "Alma legion multi-agent description",
+    "url": "https://x.com/yice_ai/status/2137723831557222673",
+    "date": "2026-12-29",
+    "notes": "Details on multi-agent roles, modes, worktrees, and mobile control."
+  },
+  {
+    "id": "arxiv-acdc",
+    "type": "paper",
+    "title": "Aircraft Conceptual Design Chat (ACDC): An Agentic GraphRAG Framework Bridging Requirements and Design",
+    "url": "https://arxiv.org/abs/2612.40937",
+    "date": "2026-12-24",
+    "notes": "Multi-agent HoQ + KG for aircraft design variables. Median error 9.6% ID."
+  }
+]
