@@ -1,0 +1,23 @@
+[
+  {
+    "id": "arxiv-spectra",
+    "url": "https://arxiv.org/abs/2612.44151",
+    "title": "SPECTRA: Structured Pointer Evidence Compilation over Trajectories for Long-Horizon Agentic Memory",
+    "type": "paper",
+    "date": "2026-12-28"
+  },
+  {
+    "id": "gh-spectra",
+    "url": "https://github.com/EverM0re/SPECTRA",
+    "title": "EverM0re/SPECTRA",
+    "type": "repo",
+    "date": "2026-12-28"
+  },
+  {
+    "id": "arxiv-aforts",
+    "url": "https://arxiv.org/abs/2612.44590",
+    "title": "AFORTS: Reflective Tree Search with Pareto Guidance for Agentic Workflow Optimization",
+    "type": "paper",
+    "date": "2026-12-28"
+  }
+]
