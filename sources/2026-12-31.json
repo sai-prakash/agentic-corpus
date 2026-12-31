@@ -1,0 +1,23 @@
+[
+  {
+    "id": "arxiv-hyper-macnet",
+    "url": "https://arxiv.org/abs/2612.46302",
+    "title": "HYPER-MACNET: Task-Aware Hypergraphs for Collective Intelligence in Multi-Agent LLMs",
+    "type": "paper",
+    "date": "2026-12-29"
+  },
+  {
+    "id": "arxiv-tell-only",
+    "url": "https://arxiv.org/abs/2612.46686",
+    "title": "Tell Only What You Know: An Empirical Study of How Coding-Agent Harnesses Report Interrupted Tool Calls",
+    "type": "paper",
+    "date": "2026-12-29"
+  },
+  {
+    "id": "arxiv-rsi-galaxy",
+    "url": "https://arxiv.org/abs/2612.41368",
+    "title": "RSI-Galaxy: Evolve, Scale and Internalize Harness for General Agents",
+    "type": "paper",
+    "date": "2026-12-24"
+  }
+]
