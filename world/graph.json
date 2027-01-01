@@ -1,1 +1,104 @@
-GRAPH_CONTENT_HERE
+{
+  "nodes": [
+    {
+      "id": "agent-harness",
+      "type": "method",
+      "label": "Agent harness",
+      "heat": 5,
+      "updated": "2026-09-29"
+    },
+    {
+      "id": "graph-engineering",
+      "type": "method",
+      "label": "Graph engineering",
+      "heat": 5,
+      "updated": "2026-12-01"
+    },
+    {
+      "id": "multi-agent",
+      "type": "paradigm",
+      "label": "Multi-agent",
+      "heat": 4,
+      "updated": "2026-12-31"
+    },
+    {
+      "id": "agent-memory",
+      "type": "structure",
+      "label": "Agent memory",
+      "heat": 4,
+      "updated": "2027-01-01"
+    },
+    {
+      "id": "hyper-macnet",
+      "type": "method",
+      "label": "HYPER-MACNET",
+      "heat": 4,
+      "updated": "2026-12-31"
+    },
+    {
+      "id": "tell-only-what-you-know",
+      "type": "method",
+      "label": "Tell only what you know",
+      "heat": 4,
+      "updated": "2026-12-31"
+    },
+    {
+      "id": "lgmem",
+      "type": "structure",
+      "label": "LGMem",
+      "heat": 4,
+      "updated": "2027-01-01"
+    },
+    {
+      "id": "evimap",
+      "type": "method",
+      "label": "EviMap",
+      "heat": 4,
+      "updated": "2027-01-01"
+    }
+  ],
+  "edges": [
+    {
+      "from": "hyper-macnet",
+      "to": "multi-agent",
+      "rel": "uses",
+      "source": "arxiv-hyper-macnet"
+    },
+    {
+      "from": "hyper-macnet",
+      "to": "graph-engineering",
+      "rel": "applies",
+      "source": "arxiv-hyper-macnet"
+    },
+    {
+      "from": "tell-only-what-you-know",
+      "to": "agent-harness",
+      "rel": "diagnoses",
+      "source": "arxiv-tell-only"
+    },
+    {
+      "from": "lgmem",
+      "to": "agent-memory",
+      "rel": "refines",
+      "source": "arxiv-lgmem"
+    },
+    {
+      "from": "lgmem",
+      "to": "graph-engineering",
+      "rel": "uses",
+      "source": "arxiv-lgmem"
+    },
+    {
+      "from": "evimap",
+      "to": "agent-harness",
+      "rel": "optimizes",
+      "source": "arxiv-evimap"
+    },
+    {
+      "from": "evimap",
+      "to": "agent-memory",
+      "rel": "uses",
+      "source": "arxiv-evimap"
+    }
+  ]
+}

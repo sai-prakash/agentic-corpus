@@ -1,0 +1,30 @@
+[
+  {
+    "id": "arxiv-lgmem",
+    "url": "https://arxiv.org/abs/2612.48131",
+    "title": "LGMem: Lightweight Graph Memory for Long-Term Conversational Agents",
+    "type": "paper",
+    "date": "2026-12-30"
+  },
+  {
+    "id": "arxiv-evimap",
+    "url": "https://arxiv.org/abs/2612.48915",
+    "title": "EviMap: Measured Evidence as Memory for Self-Improving LLM Agent Harnesses",
+    "type": "paper",
+    "date": "2026-12-30"
+  },
+  {
+    "id": "github-evimap",
+    "url": "https://github.com/EviMap/EviMap",
+    "title": "EviMap code and evolved harnesses",
+    "type": "repo",
+    "date": "2026-12-30"
+  },
+  {
+    "id": "arxiv-denom",
+    "url": "https://arxiv.org/abs/2612.48147",
+    "title": "Benchmarking and Improving GraphRAG Methods Under Polysemous Scenarios",
+    "type": "paper",
+    "date": "2026-12-30"
+  }
+]
