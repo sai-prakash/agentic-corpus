@@ -1,0 +1,51 @@
+[
+  {
+    "id": "arxiv-supermem",
+    "url": "https://arxiv.org/abs/2612.51000",
+    "title": "SuperMem: Omni-Native Super-Hypergraph Memory for LLM Agents",
+    "type": "paper",
+    "date": "2026-12-31"
+  },
+  {
+    "id": "github-supermem",
+    "url": "https://github.com/LHRLAB/SuperMem",
+    "title": "SuperMem official resources (ICLR 2027)",
+    "type": "repo",
+    "date": "2026-12-31"
+  },
+  {
+    "id": "arxiv-red",
+    "url": "https://arxiv.org/abs/2612.51072",
+    "title": "Retrieve, Expand, Decide: A Modular Design Framework for Long-Term Memory Access",
+    "type": "paper",
+    "date": "2026-12-31"
+  },
+  {
+    "id": "arxiv-decision-instability",
+    "url": "https://arxiv.org/abs/2612.49782",
+    "title": "Decision instability beyond retrieval metrics in consolidated agent memory",
+    "type": "paper",
+    "date": "2026-12-31"
+  },
+  {
+    "id": "arxiv-streamevolve",
+    "url": "https://arxiv.org/abs/2612.46088",
+    "title": "StreamEvolve: Harness Evolution for Memory-Augmented Streaming Video Agent",
+    "type": "paper",
+    "date": "2026-12-29"
+  },
+  {
+    "id": "x-agent-shapes",
+    "url": "https://x.com/CoreyGallon/status/2139165463892361271",
+    "title": "Agent Shapes talk recirculation (long-context limits, eight shapes)",
+    "type": "post",
+    "date": "2027-01-02"
+  },
+  {
+    "id": "x-supermem-note",
+    "url": "https://x.com/asteris_ai/status/2139111927636779426",
+    "title": "SuperMem multimodal memory note",
+    "type": "post",
+    "date": "2027-01-01"
+  }
+]

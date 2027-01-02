@@ -26,7 +26,7 @@
       "type": "structure",
       "label": "Agent memory",
       "heat": 4,
-      "updated": "2027-01-01"
+      "updated": "2027-01-02"
     },
     {
       "id": "hyper-macnet",
@@ -55,6 +55,13 @@
       "label": "EviMap",
       "heat": 4,
       "updated": "2027-01-01"
+    },
+    {
+      "id": "supermem",
+      "type": "structure",
+      "label": "SuperMem",
+      "heat": 4,
+      "updated": "2027-01-02"
     }
   ],
   "edges": [
@@ -99,6 +106,18 @@
       "to": "agent-memory",
       "rel": "uses",
       "source": "arxiv-evimap"
+    },
+    {
+      "from": "supermem",
+      "to": "agent-memory",
+      "rel": "refines",
+      "source": "arxiv-supermem"
+    },
+    {
+      "from": "supermem",
+      "to": "graph-engineering",
+      "rel": "uses",
+      "source": "arxiv-supermem"
     }
   ]
 }
